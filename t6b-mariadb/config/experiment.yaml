@@ -1,0 +1,50 @@
+# T6-B - konfigurimi i eksperimentit
+seed: 20261204
+
+images:
+  postgres: "postgres:16.4-bookworm"
+  mariadb: "mariadb:11.4.3"
+  fsutil: "debian:12.7-slim"
+  sysbench: "t6b-sysbench:1.0.20"
+
+# Madhesite e databazes (sysbench: 16 tabela x N rreshta)
+sizes:
+  small: {tables: 16, table_size: 600000}     # ~2.5 GB
+  large: {tables: 16, table_size: 2400000}    # ~10 GB
+# rezerve (~1 GB / ~4 GB):
+#   small: {tables: 16, table_size: 250000}
+#   large: {tables: 16, table_size: 1000000}
+
+write_loads:
+  low: 50
+  medium: 150
+  high: 300
+main_load: medium
+sysbench_threads: 8
+
+ledger_rate_per_s: 20
+
+timing:
+  warmup_s: 45
+  gap_after_backup_s: 60
+  ready_timeout_s: 1800
+
+strategies: [logical, physical, pitr]
+scenarios: [drop_table, corrupt_files, instance_loss]
+repetitions: 5
+
+writeload_experiment:
+  size: small
+  loads: [low, high]
+  repetitions: 3
+  scenarios: [instance_loss]
+
+corruption:
+  pages_per_file: 8
+
+postgres:
+  archive_timeout_s: 30
+  process_max: 4
+
+mariadb:
+  parallel: 4

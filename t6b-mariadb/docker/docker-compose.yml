@@ -1,0 +1,38 @@
+name: t6b
+
+services:
+  mariadb:
+    image: mariadb:11.4.3
+    container_name: t6b-mariadb
+    environment:
+      MARIADB_ROOT_PASSWORD: t6b-lab-only
+      MARIADB_DATABASE: bench
+    ports: ["127.0.0.1:3306:3306"]
+    volumes:
+      - ../volumes/ma_data:/var/lib/mysql
+      - ../volumes/ma_backup:/backup
+      - ../volumes/ma_binlog_archive:/archive
+      - ./mariadb/t6b.cnf:/etc/mysql/conf.d/t6b.cnf:ro
+    stop_grace_period: 120s
+
+  binlog-archiver:
+    image: mariadb:11.4.3
+    container_name: t6b-binlog-archiver
+    depends_on: [mariadb]
+    restart: "no"
+    volumes:
+      - ../volumes/ma_binlog_archive:/archive
+    entrypoint: ["bash", "-c"]
+    command:
+      - >
+        until mariadb-admin ping -h mariadb -uroot -pt6b-lab-only --silent; do sleep 1; done;
+        first=$$(mariadb -h mariadb -uroot -pt6b-lab-only -N -e 'SHOW BINARY LOGS' | head -1 | cut -f1);
+        cd /archive && exec mariadb-binlog --read-from-remote-server --host=mariadb
+        --user=root --password=t6b-lab-only --raw --stop-never
+        --stop-never-slave-server-id=99 --result-file=/archive/ "$$first"
+
+  sysbench:
+    build: ./sysbench
+    image: t6b-sysbench:1.0.20
+    profiles: ["tools"]
+

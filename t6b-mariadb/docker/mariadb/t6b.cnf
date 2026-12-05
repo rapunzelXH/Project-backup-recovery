@@ -1,0 +1,10 @@
+[mariadb]
+server_id                      = 1
+log_bin                        = mysql-bin
+binlog_format                  = ROW
+sync_binlog                    = 1
+innodb_flush_log_at_trx_commit = 1
+innodb_buffer_pool_size        = 1G
+innodb_log_file_size           = 1G
+max_allowed_packet             = 256M
+skip_name_resolve              = ON
