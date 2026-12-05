@@ -469,4 +469,4 @@ class MariaDBAdapter(DBMSAdapter):
             "FROM information_schema.tables "
             "WHERE table_schema = 'bench'"
         ).stdout.strip()
-        return
+        return int(float(out or 0))
