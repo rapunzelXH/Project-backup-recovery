@@ -1,8 +1,8 @@
 {
   "dbms": "mariadb",
   "size": "large",
-  "db_bytes": 8898281472,
-  "prepare_s": 4830.505526065826,
+  "db_bytes": 8752447488,
+  "prepare_s": 6183.5298063755035,
   "tables": 16,
   "table_size": 2400000
 }

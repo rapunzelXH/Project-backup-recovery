@@ -16,17 +16,17 @@ sizes:
 #   large: {tables: 16, table_size: 1000000}
 
 write_loads:
-  low: 5
-  medium: 20
-  high: 40
+  low: 3
+  medium: 10
+  high: 20
 main_load: medium
 sysbench_threads: 4
 
 ledger_rate_per_s: 5
 
 timing:
-  warmup_s: 45
-  gap_after_backup_s: 60
+  warmup_s: 30
+  gap_after_backup_s: 30
   ready_timeout_s: 1800
 
 strategies: [logical, physical, pitr]
