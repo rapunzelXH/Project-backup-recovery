@@ -20,11 +20,11 @@ class DockerStatsMonitor(threading.Thread):
     def __init__(self, container: str, csv_path: Path):
         super().__init__(daemon=True, name='docker-stats')
         self.container, self.csv_path = (container, Path(csv_path))
-        self._stop = threading.Event()
+        self._halt = threading.Event()
         self.proc: subprocess.Popen | None = None
 
     def stop(self) -> None:
-        self._stop.set()
+        self._halt.set()
         if self.proc:
             self.proc.terminate()
         self.join(10)
@@ -35,7 +35,7 @@ class DockerStatsMonitor(threading.Thread):
             w = csv.writer(f)
             w.writerow(['t', 'cpu_pct', 'mem_bytes', 'blk_read', 'blk_write'])
             for line in self.proc.stdout:
-                if self._stop.is_set():
+                if self._halt.is_set():
                     break
                 line = ANSI.sub('', line).strip()
                 if not line.startswith('{'):

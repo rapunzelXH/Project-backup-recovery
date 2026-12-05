@@ -14,14 +14,14 @@ class LedgerWriter(threading.Thread):
         self.csv_path = Path(csv_path)
         self.interval = 1.0 / rate_per_s
         self.ph = placeholder
-        self._stop = threading.Event()
+        self._halt = threading.Event()
         self.last_seq = 0
         self.last_ack_t: float | None = None
         self.error: str | None = None
         self.t_start: float | None = None
 
     def stop(self, timeout: float=10) -> None:
-        self._stop.set()
+        self._halt.set()
         self.join(timeout)
 
     def run(self) -> None:
@@ -34,7 +34,7 @@ class LedgerWriter(threading.Thread):
             w = csv.writer(f)
             w.writerow(['client_seq', 't_ack'])
             seq = 0
-            while not self._stop.is_set():
+            while not self._halt.is_set():
                 seq += 1
                 try:
                     cur.execute(sql, (seq, f'payload-{seq:012d}'))
@@ -50,7 +50,7 @@ class LedgerWriter(threading.Thread):
                 next_t += self.interval
                 delay = next_t - time.time()
                 if delay > 0:
-                    self._stop.wait(delay)
+                    self._halt.wait(delay)
         try:
             conn.close()
         except Exception:
