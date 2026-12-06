@@ -1,0 +1,63 @@
+# T6-B - konfigurimi i perbashket i eksperimentit (baseline i ekipit T6)
+# Ndryshimet ketu duhen rene dakord me grupet T6-A dhe T6-C (Week 0).
+
+seed: 20261204            # per renditjen e rastesishme te ekzekutimeve dhe faqet e korruptuara
+
+# --- Versione te fiksuara (pinned). Digest-et regjistrohen me `make versions`. ---
+images:
+  postgres: "postgres:16.4-bookworm"
+  mariadb: "mariadb:11.4.3"
+  fsutil: "debian:12.7-slim"
+  sysbench: "t6b-sysbench:1.0.20"
+
+# --- Madhesite e databazes (sysbench: 16 tabela x N rreshta) ---
+# Rreth 260 B/rresht ne disk (tabele + indekse). Madhesia reale matet dhe raportohet.
+# Nese makina eshte e dobet, perdorni profilin "fallback" (2 GB / 10 GB) dhe shenojeni ne paper.
+# PROFILI 10 GB: ~2.5 GB dhe ~10 GB (raport 4x per RQ2). Madhesia reale matet dhe raportohet.
+sizes:
+  small: {tables: 16, table_size: 480000}     # ~2.5 GB
+  large: {tables: 16, table_size: 840000}    # ~10 GB
+# rezerve nese koha nuk mjafton (~1 GB / ~4 GB):
+#   small: {tables: 16, table_size: 250000}
+#   large: {tables: 16, table_size: 1000000}
+# profili origjinal (kerkon ~35-45 ore makine per DBMS):
+#   small: {tables: 16, table_size: 1200000}  # ~5 GB
+#   large: {tables: 16, table_size: 4800000}  # ~20 GB
+
+# --- Ngarkesa e shkrimit (sysbench oltp_write_only, --rate = transaksione/s) ---
+write_loads:
+  low: 50
+  medium: 150
+  high: 300
+main_load: medium
+sysbench_threads: 8
+
+# --- Ledger-i i RPO-se (shkrues i vecante, cdo commit i konfirmuar regjistrohet) ---
+ledger_rate_per_s: 20
+
+# --- Kohet e nje ekzekutimi (sekonda) ---
+timing:
+  warmup_s: 45                 # dritarja baze per RQ3 (pa backup)
+  gap_after_backup_s: 60       # punet qe vazhdojne pas backup-it para incidentit
+  ready_timeout_s: 1800
+
+strategies: [logical, physical, pitr]
+scenarios: [drop_table, corrupt_files, instance_loss]
+repetitions: 5
+
+# Nen-eksperimenti RQ2 (ngarkesa e shkrimit): vetem madhesia small
+writeload_experiment:
+  size: small
+  loads: [low, high]
+  repetitions: 3               # prioritet i dyte: nis pas matrices kryesore
+  scenarios: [instance_loss]   # shtoni drop_table nese keni kohe (+30 ekzekutime)
+
+corruption:
+  pages_per_file: 8            # sa faqe te rastesishme mbishkruhen me bajte te rastesishem
+
+postgres:
+  archive_timeout_s: 30
+  process_max: 4               # paralelizmi i pg_dump/pg_restore/pgBackRest
+
+mariadb:
+  parallel: 4                  # paralelizmi i mariadb-backup

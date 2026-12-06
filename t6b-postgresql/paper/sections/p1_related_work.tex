@@ -1,0 +1,29 @@
+% Owner: Personi 1
+\section{Background and Related Work}
+\textbf{Backup strategies.} A \emph{logical} backup exports rows and schema as SQL or an archive format (pg\_dump, mariadb-dump); restore re-executes inserts and rebuilds indexes. A \emph{physical} backup copies data files at block level (pgBackRest, mariadb-backup) and is made consistent by replaying the write-ahead log produced during the copy. \emph{PITR} combines a physical base backup with a continuously archived log (PostgreSQL WAL, MariaDB binary log) that can be replayed to any moment before the failure~\cite{pgdocs,mysqldocs}.
+
+\textbf{Recovery in DBMS research.} ARIES~\cite{aries} established WAL-based crash recovery. Recent work reduces recovery time inside the engine: constant-time recovery in Azure SQL Database bounds undo time regardless of transaction size~\cite{ctr2019}; LeanStore's logging design revisits logging, checkpointing and recovery for high-performance storage engines~\cite{leis2020}; concurrent prefix recovery provides point-in-time-consistent commits~\cite{cpr2019}; and TimeCloth studies fast point-in-time recovery in a cloud-native database~\cite{timecloth2024}. These works improve database recovery mechanisms, but their focus differs from an administrator's choice among backup tools and operational recovery procedures.
+
+\textbf{Empirical backup and disaster-recovery studies.} Mendonça et al.~\cite{mendonca2020} use an integrated model-and-experiment approach to evaluate real-world disaster-recovery solutions. They consider availability, RPO, RTO, downtime and cost, and use sensitivity analysis to identify parameters that influence recovery objectives. Their work is directly relevant to operational recovery metrics, although it does not provide the same controlled, tool-level comparison of logical, physical and PITR strategies across database failure scenarios used in this study. Petrov et al.~\cite{petrov2022} investigate MySQL 8.0 and compare how different storage repositories affect logical archive and restore performance. Their results show that repository characteristics and database size influence backup and recovery speed; however, the study does not measure acknowledged-transaction loss as RPO or compare recovery from controlled failure scenarios.
+
+\textbf{Research gap.} Prior work addresses engine-level recovery mechanisms, disaster-recovery solutions, or the performance of particular database storage repositories. To complement these studies, our work compares operational backup strategies under a common workload and controlled failure scenarios. It measures RPO using acknowledged transactions and checks whether recovered data forms a consistent prefix, while also measuring service recovery time and backup overhead. The comparison and its replication package are intended to make the trade-offs between logical, physical and PITR recovery explicit.
+
+\begin{table*}[t]
+\centering
+\caption{Closest related studies compared with this work.}
+\label{tab:related-work}
+\footnotesize
+\begin{tabular}{p{2.4cm} p{3.0cm} p{2.4cm} p{3.4cm} p{3.0cm}}
+\hline
+\textbf{Study} & \textbf{System / scope} & \textbf{RPO / RTO} & \textbf{Scenarios / comparison} & \textbf{Replication package} \\
+\hline
+Antonopoulos et al.~\cite{ctr2019} & Azure SQL Database; engine recovery & Engine recovery time; not operational RPO & Constant-time transaction undo & Not identified in the cited paper \\
+Haubenschild et al.~\cite{leis2020} & LeanStore; storage-engine recovery & Recovery mechanism; not operational RPO/RTO & Logging and checkpointing design & Not identified in the cited paper \\
+Prasaad et al.~\cite{cpr2019} & Database prefix recovery & Consistent recovery prefix; not a backup-tool RPO comparison & Concurrent prefix recovery & Not identified in the cited paper \\
+Deng et al.~\cite{timecloth2024} & Cloud-native database & Point-in-time recovery latency & TimeCloth recovery mechanism & Not identified in the cited paper \\
+Mendonça et al.~\cite{mendonca2020} & Real-world disaster-recovery solutions & Both RPO and RTO considered & Experimental/model-based DR evaluation & No equivalent package identified \\
+Petrov et al.~\cite{petrov2022} & MySQL 8.0 storage repositories & Backup/restore speed; no acknowledged-transaction RPO & Logical archive performance across repositories & No equivalent package identified \\
+\textbf{This study} & PostgreSQL and MariaDB; operational backup tools & Acknowledged-transaction RPO and measured RTO & Logical, physical and PITR; controlled failure scenarios and workloads & Open replication package with raw measurements \\
+\hline
+\end{tabular}
+\end{table*}

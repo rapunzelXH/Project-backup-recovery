@@ -1,0 +1,12 @@
+% Owner: Personi 1
+\section{Introduction}
+When data is deleted by mistake, corrupted on disk or encrypted by ransomware, restoring from backup is often the only remaining option. Industry surveys report that attackers frequently target backups and that recovery is markedly slower and costlier when backups are compromised~\cite{sophos2024}. Recovery objectives are nevertheless usually stated as policy targets (e.g. ``daily backups'') rather than measured. Two quantities matter: how much acknowledged data is lost (RPO) and how long the service is unavailable (RTO). Both depend on the backup strategy, the failure mode, the database size and the write load.
+
+This paper answers three research questions:
+\begin{itemize}
+\item \textbf{RQ1:} What RPO and RTO do logical, physical and PITR strategies achieve for the same data set and workload?
+\item \textbf{RQ2:} How do RPO and RTO scale with database size and write load?
+\item \textbf{RQ3:} What is the performance cost of each strategy on the running database during backup?
+\end{itemize}
+
+\textbf{Contributions.} This study aims to provide: (i) a controlled comparison of logical, physical and PITR backup strategies across PostgreSQL and MariaDB; (ii) a commit-ledger method that measures RPO using acknowledged transactions and checks whether recovered data forms a consistent prefix; and (iii) a replication package containing the experiment scripts, configurations and collected measurements. The comparison evaluates recovery time, data loss and backup overhead under controlled workloads and failure scenarios.

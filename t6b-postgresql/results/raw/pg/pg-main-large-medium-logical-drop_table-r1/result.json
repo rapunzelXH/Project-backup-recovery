@@ -1,0 +1,15 @@
+{
+  "experiment": "main",
+  "dbms": "pg",
+  "size": "large",
+  "load": "medium",
+  "strategy": "logical",
+  "scenario": "drop_table",
+  "rep": 1,
+  "run_id": "pg-main-large-medium-logical-drop_table-r1",
+  "status": "started",
+  "t_run_start": 1796551245.0379922,
+  "host": "database-recovery",
+  "db_bytes": 3426931171,
+  "t_run_end": 1796551411.843871
+}

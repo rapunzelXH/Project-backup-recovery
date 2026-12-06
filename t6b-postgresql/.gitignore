@@ -1,0 +1,10 @@
+# volumet e DB (dhjetera GB) - NUK futen ne Git
+volumes/
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+# te dhenat e papërpunuara te ekzekutimeve (sysbench.log, ledger.csv) futen ne Git;
+# nese behen shume te medha, kompresojini: tar czf results/raw_<dbms>.tar.gz results/raw/<dbms>
+overleaf_t6b.zip
+run_*.log

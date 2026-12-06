@@ -1,0 +1,66 @@
+WARNING: Both event and time limits are disabled, running an endless test
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 8
+Target transaction rate: 150/sec
+Report intermediate results every 1 second(s)
+Initializing random number generator from current time
+
+
+Initializing worker threads...
+
+Threads started!
+
+[ 1s ] thds: 8 tps: 105.89 qps: 660.07 (r/w/o: 0.00/440.38/219.69) lat (ms,95%): 344.08 err/s: 0.00 reconn/s: 0.00
+[ 1s ] queue length: 39, concurrency: 8
+[ 2s ] thds: 8 tps: 174.01 qps: 1040.06 (r/w/o: 0.00/691.02/349.03) lat (ms,95%): 331.91 err/s: 0.00 reconn/s: 0.00
+[ 2s ] queue length: 6, concurrency: 8
+[ 3s ] thds: 8 tps: 142.86 qps: 854.16 (r/w/o: 0.00/568.45/285.71) lat (ms,95%): 110.66 err/s: 0.00 reconn/s: 0.00
+[ 3s ] queue length: 10, concurrency: 8
+[ 4s ] thds: 8 tps: 151.48 qps: 892.74 (r/w/o: 0.00/596.85/295.90) lat (ms,95%): 104.84 err/s: 0.00 reconn/s: 0.00
+[ 4s ] queue length: 0, concurrency: 1
+[ 5s ] thds: 8 tps: 144.45 qps: 886.63 (r/w/o: 0.00/590.75/295.88) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 5s ] queue length: 1, concurrency: 8
+[ 6s ] thds: 8 tps: 155.20 qps: 923.20 (r/w/o: 0.00/616.80/306.40) lat (ms,95%): 102.97 err/s: 0.00 reconn/s: 0.00
+[ 6s ] queue length: 0, concurrency: 3
+[ 7s ] thds: 8 tps: 126.33 qps: 767.93 (r/w/o: 0.00/511.29/256.64) lat (ms,95%): 183.21 err/s: 0.00 reconn/s: 0.00
+[ 7s ] queue length: 13, concurrency: 8
+[ 8s ] thds: 8 tps: 163.86 qps: 975.14 (r/w/o: 0.00/647.42/327.73) lat (ms,95%): 186.54 err/s: 0.00 reconn/s: 0.00
+[ 8s ] queue length: 8, concurrency: 8
+[ 9s ] thds: 8 tps: 166.28 qps: 991.64 (r/w/o: 0.00/662.10/329.55) lat (ms,95%): 92.42 err/s: 0.00 reconn/s: 0.00
+[ 9s ] queue length: 0, concurrency: 5
+[ 10s ] thds: 8 tps: 128.01 qps: 758.04 (r/w/o: 0.00/507.02/251.01) lat (ms,95%): 42.61 err/s: 0.00 reconn/s: 0.00
+[ 10s ] queue length: 0, concurrency: 3
+[ 11s ] thds: 8 tps: 140.60 qps: 865.54 (r/w/o: 0.00/578.36/287.19) lat (ms,95%): 52.89 err/s: 0.00 reconn/s: 0.00
+[ 11s ] queue length: 0, concurrency: 8
+[ 12s ] thds: 8 tps: 147.14 qps: 879.84 (r/w/o: 0.00/586.56/293.28) lat (ms,95%): 70.55 err/s: 0.00 reconn/s: 0.00
+[ 12s ] queue length: 0, concurrency: 3
+[ 13s ] thds: 8 tps: 159.84 qps: 952.07 (r/w/o: 0.00/634.38/317.69) lat (ms,95%): 81.48 err/s: 0.00 reconn/s: 0.00
+[ 13s ] queue length: 0, concurrency: 4
+[ 14s ] thds: 8 tps: 136.50 qps: 809.16 (r/w/o: 0.00/537.15/272.01) lat (ms,95%): 58.92 err/s: 0.00 reconn/s: 0.00
+[ 14s ] queue length: 0, concurrency: 8
+[ 15s ] thds: 8 tps: 154.62 qps: 925.71 (r/w/o: 0.00/618.50/307.21) lat (ms,95%): 52.89 err/s: 0.00 reconn/s: 0.00
+[ 15s ] queue length: 2, concurrency: 0
+[ 16s ] thds: 8 tps: 144.41 qps: 866.46 (r/w/o: 0.00/577.64/288.82) lat (ms,95%): 43.39 err/s: 0.00 reconn/s: 0.00
+[ 16s ] queue length: 0, concurrency: 2
+[ 17s ] thds: 8 tps: 133.94 qps: 809.63 (r/w/o: 0.00/538.75/270.88) lat (ms,95%): 53.85 err/s: 0.00 reconn/s: 0.00
+[ 17s ] queue length: 0, concurrency: 5
+[ 18s ] thds: 8 tps: 153.18 qps: 917.05 (r/w/o: 0.00/612.70/304.35) lat (ms,95%): 33.72 err/s: 0.00 reconn/s: 0.00
+[ 18s ] queue length: 0, concurrency: 2
+[ 19s ] thds: 8 tps: 129.00 qps: 784.98 (r/w/o: 0.00/523.99/260.99) lat (ms,95%): 27.66 err/s: 0.00 reconn/s: 0.00
+[ 19s ] queue length: 0, concurrency: 4
+[ 20s ] thds: 8 tps: 161.74 qps: 955.46 (r/w/o: 0.00/635.98/319.49) lat (ms,95%): 42.61 err/s: 0.00 reconn/s: 0.00
+[ 20s ] queue length: 0, concurrency: 0
+[ 21s ] thds: 8 tps: 137.00 qps: 822.00 (r/w/o: 0.00/548.00/274.00) lat (ms,95%): 61.08 err/s: 0.00 reconn/s: 0.00
+[ 21s ] queue length: 2, concurrency: 1
+[ 22s ] thds: 8 tps: 146.22 qps: 885.35 (r/w/o: 0.00/589.90/295.45) lat (ms,95%): 37.56 err/s: 0.00 reconn/s: 0.00
+[ 22s ] queue length: 2, concurrency: 3
+[ 23s ] thds: 8 tps: 163.61 qps: 979.69 (r/w/o: 0.00/653.46/326.23) lat (ms,95%): 41.10 err/s: 0.00 reconn/s: 0.00
+[ 23s ] queue length: 0, concurrency: 1
+[ 24s ] thds: 8 tps: 123.14 qps: 760.52 (r/w/o: 0.00/509.31/251.21) lat (ms,95%): 74.46 err/s: 0.00 reconn/s: 0.00
+[ 24s ] queue length: 6, concurrency: 8
+[ 25s ] thds: 8 tps: 153.75 qps: 900.11 (r/w/o: 0.00/597.70/302.41) lat (ms,95%): 69.29 err/s: 0.00 reconn/s: 0.00
+[ 25s ] queue length: 0, concurrency: 2
+[ 26s ] thds: 8 tps: 179.70 qps: 1072.20 (r/w/o: 0.00/714.80/357.40) lat (ms,95%): 75.82 err/s: 0.00 reconn/s: 0.00
+[ 26s ] queue length: 0, concurrency: 0

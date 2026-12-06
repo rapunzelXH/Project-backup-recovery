@@ -1,0 +1,21 @@
+% Owner: Personi 1. Numbers ONLY from results/analysis_pg/tables/*.csv (make analyze-own DBMS=pg)
+\subsection{PostgreSQL 16.4 (pg\_dump, pgBackRest, WAL archiving)}
+\textbf{RQ1: RPO and RTO.}
+\maybeinput{../results/analysis_pg/tables/rq1_rpo_rto.tex}
+\begin{figure}[t]\centering\maybefig{\columnwidth}{../results/analysis_pg/figures/fig_rto_boxplot.pdf}
+\caption{PostgreSQL 16.4 (pg\_dump, pgBackRest, WAL archiving): RTO per strategy and scenario (5 repetitions per box).}\label{fig:rto_pg}\end{figure}
+\begin{figure}[t]\centering\maybefig{\columnwidth}{../results/analysis_pg/figures/fig_rpo_bar.pdf}
+\caption{PostgreSQL 16.4 (pg\_dump, pgBackRest, WAL archiving): RPO (seconds of acknowledged writes lost), mean $\pm$ SD.}\label{fig:rpo_pg}\end{figure}
+\FILL{Describe Table~\ref{tab:rq1_pg}, Fig.~\ref{fig:rto_pg} and Fig.~\ref{fig:rpo_pg}: which strategy loses least / restores fastest per scenario; tests from rq1\_tests\_strategy.csv (mwu\_p\_holm, cliffs\_delta); success rate from restore\_success\_rate.csv; corruption detection from corruption\_detection.csv. Verdicts: H1 ..., H2 ..., H3 ...}
+
+\textbf{RQ2: Scaling with size and write load.}
+\maybeinput{../results/analysis_pg/tables/rq2_size_scaling.tex}
+\begin{figure}[t]\centering\maybefig{0.85\columnwidth}{../results/analysis_pg/figures/fig_rto_scaling.pdf}
+\caption{PostgreSQL 16.4 (pg\_dump, pgBackRest, WAL archiving): median RTO vs. database size (instance loss).}\label{fig:scale_pg}\end{figure}
+\FILL{Scaling exponents (rq2\_size\_scaling.csv); write-load effect (rq2\_write\_load.csv, rq2\_write\_load\_tests.csv). Verdicts: H4 ..., H5 ...}
+
+\textbf{RQ3: Cost of backup on the running database.}
+\maybeinput{../results/analysis_pg/tables/rq3_backup_impact.tex}
+\begin{figure}[t]\centering\maybefig{0.85\columnwidth}{../results/analysis_pg/figures/fig_rq3_latency.pdf}
+\caption{PostgreSQL 16.4 (pg\_dump, pgBackRest, WAL archiving): change of P95 latency during backup.}\label{fig:rq3_pg}\end{figure}
+\FILL{Throughput/latency change, backup duration and size (rq3\_backup\_impact.csv, rq3\_backup\_cost.csv), Wilcoxon p. Verdict: H6 ...}

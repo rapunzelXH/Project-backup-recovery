@@ -1,0 +1,8 @@
+{
+  "dbms": "pg",
+  "size": "small",
+  "db_bytes": 1963102691,
+  "prepare_s": 751.7953593730927,
+  "tables": 16,
+  "table_size": 480000
+}
