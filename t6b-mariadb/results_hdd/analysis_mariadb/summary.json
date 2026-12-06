@@ -1,0 +1,7 @@
+{
+  "runs_total": 2,
+  "runs_done": 2,
+  "harness_errors": 0,
+  "restore_success_rate_main": 1.0,
+  "min_n_per_cell": 1
+}

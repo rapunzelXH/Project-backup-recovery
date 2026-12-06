@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{MariaDB: Impact of running a backup on the live workload (paired Wilcoxon, baseline vs. backup window).}
+\label{tab:rq3_mariadb}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllllllllll}
+\hline
+dbms & size & strategy & n & base\_p95\_ms & backup\_p95\_ms & base\_tps & backup\_tps & backup\_s & backup\_gb & wilcoxon\_p \\
+\hline
+mariadb & large & logical & 1 & 15162.72 & 91673.40 & 4.00 & 4.85 & 8305.52 & 3.94 & -- \\
+mariadb & large & physical & 1 & 14682.90 & 44673.89 & 7.99 & 0.96 & 683.66 & 9.72 & -- \\
+\hline
+\end{tabular}}
+\end{table*}

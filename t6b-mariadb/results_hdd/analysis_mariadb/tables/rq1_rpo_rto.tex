@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{MariaDB: RTO (s) and RPO (s, transactions): repetitions n, mean, variance and P95 (SD and 95\% CI in the CSV).}
+\label{tab:rq1_mariadb}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllllllll}
+\hline
+dbms & size & scenario & strategy & rto\_s\_n & rto\_s\_mean & rto\_s\_p95 & rpo\_s\_mean & rpo\_s\_p95 & rpo\_tx\_mean \\
+\hline
+mariadb & large & drop\_table & physical & 1.00 & 8001.97 & 8001.97 & 36.03 & 36.03 & 108.00 \\
+mariadb & large & instance\_loss & logical & 1.00 & 1363.57 & 1363.57 & 8348.35 & 8348.35 & 10238.00 \\
+\hline
+\end{tabular}}
+\end{table*}
