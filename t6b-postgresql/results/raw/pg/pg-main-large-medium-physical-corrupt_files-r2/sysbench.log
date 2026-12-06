@@ -1,0 +1,392 @@
+WARNING: Both event and time limits are disabled, running an endless test
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 8
+Target transaction rate: 150/sec
+Report intermediate results every 1 second(s)
+Initializing random number generator from current time
+
+
+Initializing worker threads...
+
+Threads started!
+
+[ 1s ] thds: 8 tps: 103.62 qps: 647.62 (r/w/o: 0.00/432.41/215.21) lat (ms,95%): 303.33 err/s: 0.00 reconn/s: 0.00
+[ 1s ] queue length: 36, concurrency: 8
+[ 2s ] thds: 8 tps: 145.55 qps: 866.47 (r/w/o: 0.00/575.37/291.10) lat (ms,95%): 404.61 err/s: 0.00 reconn/s: 0.00
+[ 2s ] queue length: 52, concurrency: 8
+[ 3s ] thds: 8 tps: 164.80 qps: 1005.19 (r/w/o: 0.00/675.58/329.60) lat (ms,95%): 397.39 err/s: 0.00 reconn/s: 0.00
+[ 3s ] queue length: 48, concurrency: 8
+[ 4s ] thds: 8 tps: 162.92 qps: 964.77 (r/w/o: 0.00/638.93/325.84) lat (ms,95%): 427.07 err/s: 0.00 reconn/s: 0.00
+[ 4s ] queue length: 50, concurrency: 8
+[ 5s ] thds: 8 tps: 171.59 qps: 1034.62 (r/w/o: 0.00/690.43/344.19) lat (ms,95%): 344.08 err/s: 0.00 reconn/s: 0.00
+[ 5s ] queue length: 34, concurrency: 8
+[ 6s ] thds: 8 tps: 182.65 qps: 1095.93 (r/w/o: 0.00/730.62/365.31) lat (ms,95%): 356.70 err/s: 0.00 reconn/s: 0.00
+[ 6s ] queue length: 19, concurrency: 8
+[ 7s ] thds: 8 tps: 181.55 qps: 1088.33 (r/w/o: 0.00/726.21/362.11) lat (ms,95%): 142.39 err/s: 0.00 reconn/s: 0.00
+[ 7s ] queue length: 3, concurrency: 8
+[ 8s ] thds: 8 tps: 157.83 qps: 923.70 (r/w/o: 0.00/614.11/309.58) lat (ms,95%): 142.39 err/s: 0.00 reconn/s: 0.00
+[ 8s ] queue length: 0, concurrency: 1
+[ 9s ] thds: 8 tps: 130.36 qps: 795.20 (r/w/o: 0.00/531.47/263.73) lat (ms,95%): 53.85 err/s: 0.00 reconn/s: 0.00
+[ 9s ] queue length: 0, concurrency: 4
+[ 10s ] thds: 8 tps: 143.94 qps: 856.65 (r/w/o: 0.00/569.77/286.88) lat (ms,95%): 46.63 err/s: 0.00 reconn/s: 0.00
+[ 10s ] queue length: 0, concurrency: 3
+[ 11s ] thds: 8 tps: 147.96 qps: 892.74 (r/w/o: 0.00/593.84/298.90) lat (ms,95%): 57.87 err/s: 0.00 reconn/s: 0.00
+[ 11s ] queue length: 1, concurrency: 8
+[ 12s ] thds: 8 tps: 152.02 qps: 919.16 (r/w/o: 0.00/615.12/304.04) lat (ms,95%): 66.84 err/s: 0.00 reconn/s: 0.00
+[ 12s ] queue length: 0, concurrency: 5
+[ 13s ] thds: 8 tps: 138.87 qps: 835.21 (r/w/o: 0.00/556.47/278.73) lat (ms,95%): 43.39 err/s: 0.00 reconn/s: 0.00
+[ 13s ] queue length: 0, concurrency: 7
+[ 14s ] thds: 8 tps: 151.99 qps: 901.98 (r/w/o: 0.00/601.98/300.00) lat (ms,95%): 36.89 err/s: 0.00 reconn/s: 0.00
+[ 14s ] queue length: 0, concurrency: 4
+[ 15s ] thds: 8 tps: 148.70 qps: 880.20 (r/w/o: 0.00/584.80/295.40) lat (ms,95%): 51.02 err/s: 0.00 reconn/s: 0.00
+[ 15s ] queue length: 0, concurrency: 4
+[ 16s ] thds: 8 tps: 154.78 qps: 927.67 (r/w/o: 0.00/619.12/308.55) lat (ms,95%): 40.37 err/s: 0.00 reconn/s: 0.00
+[ 16s ] queue length: 0, concurrency: 0
+[ 17s ] thds: 8 tps: 137.59 qps: 838.42 (r/w/o: 0.00/557.30/281.12) lat (ms,95%): 37.56 err/s: 0.00 reconn/s: 0.00
+[ 17s ] queue length: 2, concurrency: 8
+[ 18s ] thds: 8 tps: 159.04 qps: 965.09 (r/w/o: 0.00/645.04/320.05) lat (ms,95%): 48.34 err/s: 0.00 reconn/s: 0.00
+[ 18s ] queue length: 0, concurrency: 8
+[ 19s ] thds: 8 tps: 167.65 qps: 998.81 (r/w/o: 0.00/667.55/331.25) lat (ms,95%): 39.65 err/s: 0.00 reconn/s: 0.00
+[ 19s ] queue length: 2, concurrency: 6
+[ 20s ] thds: 8 tps: 153.59 qps: 923.55 (r/w/o: 0.00/614.36/309.19) lat (ms,95%): 37.56 err/s: 0.00 reconn/s: 0.00
+[ 20s ] queue length: 0, concurrency: 7
+[ 21s ] thds: 8 tps: 163.08 qps: 981.47 (r/w/o: 0.00/656.33/325.14) lat (ms,95%): 50.11 err/s: 0.00 reconn/s: 0.00
+[ 21s ] queue length: 0, concurrency: 4
+[ 22s ] thds: 8 tps: 169.75 qps: 1021.52 (r/w/o: 0.00/679.02/342.50) lat (ms,95%): 78.60 err/s: 0.00 reconn/s: 0.00
+[ 22s ] queue length: 0, concurrency: 8
+[ 23s ] thds: 8 tps: 145.30 qps: 857.78 (r/w/o: 0.00/572.19/285.59) lat (ms,95%): 47.47 err/s: 0.00 reconn/s: 0.00
+[ 23s ] queue length: 0, concurrency: 2
+[ 24s ] thds: 8 tps: 162.88 qps: 976.27 (r/w/o: 0.00/650.51/325.76) lat (ms,95%): 44.17 err/s: 0.00 reconn/s: 0.00
+[ 24s ] queue length: 0, concurrency: 3
+[ 25s ] thds: 8 tps: 119.88 qps: 720.25 (r/w/o: 0.00/480.50/239.75) lat (ms,95%): 48.34 err/s: 0.00 reconn/s: 0.00
+[ 25s ] queue length: 0, concurrency: 2
+[ 26s ] thds: 8 tps: 148.28 qps: 880.68 (r/w/o: 0.00/585.12/295.56) lat (ms,95%): 30.26 err/s: 0.00 reconn/s: 0.00
+[ 26s ] queue length: 0, concurrency: 4
+[ 27s ] thds: 8 tps: 158.14 qps: 947.84 (r/w/o: 0.00/632.56/315.28) lat (ms,95%): 34.33 err/s: 0.00 reconn/s: 0.00
+[ 27s ] queue length: 0, concurrency: 1
+[ 28s ] thds: 8 tps: 163.88 qps: 987.27 (r/w/o: 0.00/657.51/329.75) lat (ms,95%): 51.02 err/s: 0.00 reconn/s: 0.00
+[ 28s ] queue length: 0, concurrency: 3
+[ 29s ] thds: 8 tps: 168.06 qps: 1022.21 (r/w/o: 0.00/684.11/338.10) lat (ms,95%): 34.33 err/s: 0.00 reconn/s: 0.00
+[ 29s ] queue length: 0, concurrency: 5
+[ 30s ] thds: 8 tps: 159.79 qps: 943.60 (r/w/o: 0.00/627.04/316.55) lat (ms,95%): 64.47 err/s: 0.00 reconn/s: 0.00
+[ 30s ] queue length: 0, concurrency: 2
+[ 31s ] thds: 8 tps: 132.60 qps: 792.60 (r/w/o: 0.00/528.40/264.20) lat (ms,95%): 62.19 err/s: 0.00 reconn/s: 0.00
+[ 31s ] queue length: 0, concurrency: 5
+[ 32s ] thds: 8 tps: 164.97 qps: 988.82 (r/w/o: 0.00/659.89/328.93) lat (ms,95%): 42.61 err/s: 0.00 reconn/s: 0.00
+[ 32s ] queue length: 0, concurrency: 1
+[ 33s ] thds: 8 tps: 139.92 qps: 849.46 (r/w/o: 0.00/565.64/283.81) lat (ms,95%): 33.72 err/s: 0.00 reconn/s: 0.00
+[ 33s ] queue length: 0, concurrency: 1
+[ 34s ] thds: 8 tps: 144.89 qps: 864.31 (r/w/o: 0.00/577.55/286.76) lat (ms,95%): 31.94 err/s: 0.00 reconn/s: 0.00
+[ 34s ] queue length: 0, concurrency: 0
+[ 35s ] thds: 8 tps: 144.27 qps: 860.61 (r/w/o: 0.00/573.07/287.54) lat (ms,95%): 27.66 err/s: 0.00 reconn/s: 0.00
+[ 35s ] queue length: 0, concurrency: 0
+[ 36s ] thds: 8 tps: 167.90 qps: 1012.38 (r/w/o: 0.00/675.59/336.79) lat (ms,95%): 51.94 err/s: 0.00 reconn/s: 0.00
+[ 36s ] queue length: 0, concurrency: 1
+[ 37s ] thds: 8 tps: 170.83 qps: 1029.96 (r/w/o: 0.00/687.31/342.66) lat (ms,95%): 31.37 err/s: 0.00 reconn/s: 0.00
+[ 37s ] queue length: 0, concurrency: 1
+[ 38s ] thds: 8 tps: 141.59 qps: 864.48 (r/w/o: 0.00/576.32/288.16) lat (ms,95%): 42.61 err/s: 0.00 reconn/s: 0.00
+[ 38s ] queue length: 0, concurrency: 5
+[ 39s ] thds: 8 tps: 152.27 qps: 891.60 (r/w/o: 0.00/592.06/299.54) lat (ms,95%): 41.10 err/s: 0.00 reconn/s: 0.00
+[ 39s ] queue length: 0, concurrency: 2
+[ 40s ] thds: 8 tps: 151.28 qps: 914.70 (r/w/o: 0.00/612.14/302.56) lat (ms,95%): 33.72 err/s: 0.00 reconn/s: 0.00
+[ 40s ] queue length: 0, concurrency: 3
+[ 41s ] thds: 8 tps: 145.81 qps: 881.88 (r/w/o: 0.00/588.25/293.63) lat (ms,95%): 28.67 err/s: 0.00 reconn/s: 0.00
+[ 41s ] queue length: 0, concurrency: 4
+[ 42s ] thds: 8 tps: 158.02 qps: 931.24 (r/w/o: 0.00/619.17/312.07) lat (ms,95%): 41.85 err/s: 0.00 reconn/s: 0.00
+[ 42s ] queue length: 0, concurrency: 2
+[ 43s ] thds: 8 tps: 135.92 qps: 831.62 (r/w/o: 0.00/555.76/275.87) lat (ms,95%): 35.59 err/s: 0.00 reconn/s: 0.00
+[ 43s ] queue length: 0, concurrency: 4
+[ 44s ] thds: 8 tps: 157.72 qps: 937.31 (r/w/o: 0.00/621.88/315.43) lat (ms,95%): 36.24 err/s: 0.00 reconn/s: 0.00
+[ 44s ] queue length: 0, concurrency: 5
+[ 45s ] thds: 8 tps: 140.95 qps: 838.72 (r/w/o: 0.00/560.81/277.91) lat (ms,95%): 55.82 err/s: 0.00 reconn/s: 0.00
+[ 45s ] queue length: 0, concurrency: 0
+[ 46s ] thds: 8 tps: 138.25 qps: 838.51 (r/w/o: 0.00/559.00/279.50) lat (ms,95%): 34.33 err/s: 0.00 reconn/s: 0.00
+[ 46s ] queue length: 0, concurrency: 3
+[ 47s ] thds: 8 tps: 145.22 qps: 895.36 (r/w/o: 0.00/599.91/295.45) lat (ms,95%): 200.47 err/s: 0.00 reconn/s: 0.00
+[ 47s ] queue length: 7, concurrency: 8
+[ 48s ] thds: 8 tps: 145.90 qps: 882.40 (r/w/o: 0.00/590.60/291.80) lat (ms,95%): 73.13 err/s: 0.00 reconn/s: 0.00
+[ 48s ] queue length: 5, concurrency: 8
+[ 49s ] thds: 8 tps: 150.04 qps: 884.25 (r/w/o: 0.00/586.17/298.09) lat (ms,95%): 81.48 err/s: 0.00 reconn/s: 0.00
+[ 49s ] queue length: 0, concurrency: 6
+[ 50s ] thds: 8 tps: 155.97 qps: 924.82 (r/w/o: 0.00/614.88/309.94) lat (ms,95%): 49.21 err/s: 0.00 reconn/s: 0.00
+[ 50s ] queue length: 0, concurrency: 4
+[ 51s ] thds: 8 tps: 137.80 qps: 819.80 (r/w/o: 0.00/546.20/273.60) lat (ms,95%): 63.32 err/s: 0.00 reconn/s: 0.00
+[ 51s ] queue length: 0, concurrency: 1
+[ 52s ] thds: 8 tps: 154.15 qps: 928.89 (r/w/o: 0.00/620.59/308.30) lat (ms,95%): 34.33 err/s: 0.00 reconn/s: 0.00
+[ 52s ] queue length: 0, concurrency: 2
+[ 53s ] thds: 8 tps: 135.05 qps: 827.32 (r/w/o: 0.00/552.21/275.11) lat (ms,95%): 61.08 err/s: 0.00 reconn/s: 0.00
+[ 53s ] queue length: 0, concurrency: 7
+[ 54s ] thds: 8 tps: 155.17 qps: 938.85 (r/w/o: 0.00/627.53/311.32) lat (ms,95%): 71.83 err/s: 0.00 reconn/s: 0.00
+[ 54s ] queue length: 4, concurrency: 8
+[ 55s ] thds: 8 tps: 147.32 qps: 865.50 (r/w/o: 0.00/573.93/291.57) lat (ms,95%): 87.56 err/s: 0.00 reconn/s: 0.00
+[ 55s ] queue length: 0, concurrency: 3
+[ 56s ] thds: 8 tps: 148.68 qps: 891.07 (r/w/o: 0.00/594.71/296.36) lat (ms,95%): 37.56 err/s: 0.00 reconn/s: 0.00
+[ 56s ] queue length: 0, concurrency: 4
+[ 57s ] thds: 8 tps: 156.05 qps: 924.40 (r/w/o: 0.00/614.28/310.12) lat (ms,95%): 43.39 err/s: 0.00 reconn/s: 0.00
+[ 57s ] queue length: 0, concurrency: 4
+[ 58s ] thds: 8 tps: 157.18 qps: 946.11 (r/w/o: 0.00/630.74/315.37) lat (ms,95%): 56.84 err/s: 0.00 reconn/s: 0.00
+[ 58s ] queue length: 0, concurrency: 3
+[ 59s ] thds: 8 tps: 127.94 qps: 774.64 (r/w/o: 0.00/515.76/258.88) lat (ms,95%): 70.55 err/s: 0.00 reconn/s: 0.00
+[ 59s ] queue length: 0, concurrency: 6
+[ 60s ] thds: 8 tps: 147.66 qps: 875.97 (r/w/o: 0.00/585.64/290.33) lat (ms,95%): 106.75 err/s: 0.00 reconn/s: 0.00
+[ 60s ] queue length: 0, concurrency: 5
+[ 61s ] thds: 8 tps: 137.60 qps: 837.59 (r/w/o: 0.00/559.39/278.20) lat (ms,95%): 106.75 err/s: 0.00 reconn/s: 0.00
+[ 61s ] queue length: 0, concurrency: 7
+[ 62s ] thds: 8 tps: 146.18 qps: 873.05 (r/w/o: 0.00/578.67/294.38) lat (ms,95%): 204.11 err/s: 0.00 reconn/s: 0.00
+[ 62s ] queue length: 22, concurrency: 8
+[ 63s ] thds: 8 tps: 181.19 qps: 1090.12 (r/w/o: 0.00/728.73/361.39) lat (ms,95%): 262.64 err/s: 0.00 reconn/s: 0.00
+[ 63s ] queue length: 0, concurrency: 6
+[ 64s ] thds: 8 tps: 145.30 qps: 876.87 (r/w/o: 0.00/583.23/293.63) lat (ms,95%): 106.75 err/s: 0.00 reconn/s: 0.00
+[ 64s ] queue length: 6, concurrency: 8
+[ 65s ] thds: 8 tps: 182.43 qps: 1086.70 (r/w/o: 0.00/725.78/360.92) lat (ms,95%): 95.81 err/s: 0.00 reconn/s: 0.00
+[ 65s ] queue length: 1, concurrency: 8
+[ 66s ] thds: 8 tps: 125.62 qps: 768.80 (r/w/o: 0.00/514.54/254.26) lat (ms,95%): 287.38 err/s: 0.00 reconn/s: 0.00
+[ 66s ] queue length: 42, concurrency: 8
+[ 67s ] thds: 8 tps: 115.98 qps: 692.87 (r/w/o: 0.00/459.90/232.97) lat (ms,95%): 746.32 err/s: 0.00 reconn/s: 0.00
+[ 67s ] queue length: 96, concurrency: 8
+[ 68s ] thds: 8 tps: 217.62 qps: 1306.73 (r/w/o: 0.00/873.49/433.24) lat (ms,95%): 707.07 err/s: 0.00 reconn/s: 0.00
+[ 68s ] queue length: 28, concurrency: 8
+[ 69s ] thds: 8 tps: 171.94 qps: 1016.62 (r/w/o: 0.00/676.75/339.87) lat (ms,95%): 207.82 err/s: 0.00 reconn/s: 0.00
+[ 69s ] queue length: 0, concurrency: 2
+[ 70s ] thds: 8 tps: 132.96 qps: 792.75 (r/w/o: 0.00/527.84/264.92) lat (ms,95%): 80.03 err/s: 0.00 reconn/s: 0.00
+[ 70s ] queue length: 0, concurrency: 0
+[ 71s ] thds: 8 tps: 105.83 qps: 663.65 (r/w/o: 0.00/445.07/218.58) lat (ms,95%): 337.94 err/s: 0.00 reconn/s: 0.00
+[ 71s ] queue length: 36, concurrency: 8
+[ 72s ] thds: 8 tps: 186.08 qps: 1121.53 (r/w/o: 0.00/749.38/372.16) lat (ms,95%): 344.08 err/s: 0.00 reconn/s: 0.00
+[ 72s ] queue length: 4, concurrency: 8
+[ 73s ] thds: 8 tps: 127.63 qps: 740.88 (r/w/o: 0.00/489.60/251.28) lat (ms,95%): 89.16 err/s: 0.00 reconn/s: 0.00
+[ 73s ] queue length: 0, concurrency: 6
+[ 74s ] thds: 8 tps: 133.81 qps: 798.89 (r/w/o: 0.00/532.26/266.63) lat (ms,95%): 56.84 err/s: 0.00 reconn/s: 0.00
+[ 74s ] queue length: 0, concurrency: 2
+[ 75s ] thds: 8 tps: 135.33 qps: 815.96 (r/w/o: 0.00/544.31/271.65) lat (ms,95%): 80.03 err/s: 0.00 reconn/s: 0.00
+[ 75s ] queue length: 0, concurrency: 4
+[ 76s ] thds: 8 tps: 144.63 qps: 871.76 (r/w/o: 0.00/581.50/290.25) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 76s ] queue length: 2, concurrency: 8
+[ 77s ] thds: 8 tps: 154.26 qps: 927.54 (r/w/o: 0.00/617.02/310.52) lat (ms,95%): 211.60 err/s: 0.00 reconn/s: 0.00
+[ 77s ] queue length: 10, concurrency: 8
+[ 78s ] thds: 8 tps: 154.46 qps: 925.79 (r/w/o: 0.00/616.86/308.93) lat (ms,95%): 179.94 err/s: 0.00 reconn/s: 0.00
+[ 78s ] queue length: 0, concurrency: 7
+[ 79s ] thds: 8 tps: 161.87 qps: 963.25 (r/w/o: 0.00/643.50/319.75) lat (ms,95%): 94.10 err/s: 0.00 reconn/s: 0.00
+[ 79s ] queue length: 0, concurrency: 4
+[ 80s ] thds: 8 tps: 131.16 qps: 784.93 (r/w/o: 0.00/523.62/261.31) lat (ms,95%): 70.55 err/s: 0.00 reconn/s: 0.00
+[ 80s ] queue length: 0, concurrency: 4
+[ 81s ] thds: 8 tps: 119.78 qps: 740.92 (r/w/o: 0.00/495.55/245.36) lat (ms,95%): 150.29 err/s: 0.00 reconn/s: 0.00
+[ 81s ] queue length: 37, concurrency: 8
+[ 82s ] thds: 8 tps: 174.04 qps: 1036.99 (r/w/o: 0.00/692.02/344.97) lat (ms,95%): 369.77 err/s: 0.00 reconn/s: 0.00
+[ 82s ] queue length: 0, concurrency: 5
+[ 83s ] thds: 8 tps: 138.29 qps: 805.05 (r/w/o: 0.00/533.40/271.64) lat (ms,95%): 70.55 err/s: 0.00 reconn/s: 0.00
+[ 83s ] queue length: 0, concurrency: 0
+[ 84s ] thds: 8 tps: 162.78 qps: 1000.94 (r/w/o: 0.00/669.31/331.62) lat (ms,95%): 144.97 err/s: 0.00 reconn/s: 0.00
+[ 84s ] queue length: 2, concurrency: 8
+[ 85s ] thds: 8 tps: 139.26 qps: 815.50 (r/w/o: 0.00/540.99/274.50) lat (ms,95%): 101.13 err/s: 0.00 reconn/s: 0.00
+[ 85s ] queue length: 0, concurrency: 2
+[ 86s ] thds: 8 tps: 144.84 qps: 876.05 (r/w/o: 0.00/583.36/292.68) lat (ms,95%): 94.10 err/s: 0.00 reconn/s: 0.00
+[ 86s ] queue length: 4, concurrency: 8
+[ 87s ] thds: 8 tps: 152.15 qps: 906.87 (r/w/o: 0.00/606.58/300.29) lat (ms,95%): 108.68 err/s: 0.00 reconn/s: 0.00
+[ 87s ] queue length: 0, concurrency: 0
+[ 88s ] thds: 8 tps: 147.04 qps: 893.25 (r/w/o: 0.00/596.17/297.08) lat (ms,95%): 52.89 err/s: 0.00 reconn/s: 0.00
+[ 88s ] queue length: 0, concurrency: 4
+[ 89s ] thds: 8 tps: 139.93 qps: 849.55 (r/w/o: 0.00/565.70/283.85) lat (ms,95%): 75.82 err/s: 0.00 reconn/s: 0.00
+[ 89s ] queue length: 3, concurrency: 8
+[ 90s ] thds: 8 tps: 148.41 qps: 893.44 (r/w/o: 0.00/596.62/296.82) lat (ms,95%): 189.93 err/s: 0.00 reconn/s: 0.00
+[ 90s ] queue length: 1, concurrency: 8
+[ 91s ] thds: 8 tps: 164.05 qps: 964.56 (r/w/o: 0.00/641.39/323.17) lat (ms,95%): 125.52 err/s: 0.00 reconn/s: 0.00
+[ 91s ] queue length: 0, concurrency: 3
+[ 92s ] thds: 8 tps: 153.78 qps: 924.71 (r/w/o: 0.00/617.15/307.56) lat (ms,95%): 66.84 err/s: 0.00 reconn/s: 0.00
+[ 92s ] queue length: 0, concurrency: 5
+[ 93s ] thds: 8 tps: 161.30 qps: 969.78 (r/w/o: 0.00/646.19/323.59) lat (ms,95%): 95.81 err/s: 0.00 reconn/s: 0.00
+[ 93s ] queue length: 0, concurrency: 4
+[ 94s ] thds: 8 tps: 116.74 qps: 718.58 (r/w/o: 0.00/482.07/236.51) lat (ms,95%): 383.33 err/s: 0.00 reconn/s: 0.00
+[ 94s ] queue length: 18, concurrency: 8
+[ 95s ] thds: 8 tps: 184.33 qps: 1093.96 (r/w/o: 0.00/727.30/366.66) lat (ms,95%): 200.47 err/s: 0.00 reconn/s: 0.00
+[ 95s ] queue length: 0, concurrency: 5
+[ 96s ] thds: 8 tps: 141.15 qps: 846.91 (r/w/o: 0.00/561.61/285.31) lat (ms,95%): 125.52 err/s: 0.00 reconn/s: 0.00
+[ 96s ] queue length: 6, concurrency: 8
+[ 97s ] thds: 8 tps: 173.32 qps: 1034.99 (r/w/o: 0.00/691.32/343.68) lat (ms,95%): 193.38 err/s: 0.00 reconn/s: 0.00
+[ 97s ] queue length: 0, concurrency: 8
+[ 98s ] thds: 8 tps: 139.20 qps: 832.17 (r/w/o: 0.00/555.79/276.38) lat (ms,95%): 69.29 err/s: 0.00 reconn/s: 0.00
+[ 98s ] queue length: 0, concurrency: 4
+[ 99s ] thds: 8 tps: 132.69 qps: 811.11 (r/w/o: 0.00/540.74/270.37) lat (ms,95%): 142.39 err/s: 0.00 reconn/s: 0.00
+[ 99s ] queue length: 1, concurrency: 8
+[ 100s ] thds: 8 tps: 142.95 qps: 851.68 (r/w/o: 0.00/569.78/281.89) lat (ms,95%): 158.63 err/s: 0.00 reconn/s: 0.00
+[ 100s ] queue length: 0, concurrency: 3
+[ 101s ] thds: 8 tps: 106.64 qps: 659.78 (r/w/o: 0.00/442.51/217.27) lat (ms,95%): 118.92 err/s: 0.00 reconn/s: 0.00
+[ 101s ] queue length: 16, concurrency: 8
+[ 102s ] thds: 8 tps: 179.30 qps: 1064.71 (r/w/o: 0.00/707.12/357.59) lat (ms,95%): 248.83 err/s: 0.00 reconn/s: 0.00
+[ 102s ] queue length: 1, concurrency: 8
+[ 103s ] thds: 8 tps: 163.96 qps: 964.74 (r/w/o: 0.00/641.83/322.91) lat (ms,95%): 65.65 err/s: 0.00 reconn/s: 0.00
+[ 103s ] queue length: 0, concurrency: 3
+[ 104s ] thds: 8 tps: 124.90 qps: 764.36 (r/w/o: 0.00/508.58/255.79) lat (ms,95%): 121.08 err/s: 0.00 reconn/s: 0.00
+[ 104s ] queue length: 2, concurrency: 8
+[ 105s ] thds: 8 tps: 167.92 qps: 1008.54 (r/w/o: 0.00/674.69/333.85) lat (ms,95%): 75.82 err/s: 0.00 reconn/s: 0.00
+[ 105s ] queue length: 0, concurrency: 6
+[ 106s ] thds: 8 tps: 141.49 qps: 830.16 (r/w/o: 0.00/551.13/279.03) lat (ms,95%): 137.35 err/s: 0.00 reconn/s: 0.00
+[ 106s ] queue length: 1, concurrency: 8
+[ 107s ] thds: 8 tps: 134.09 qps: 826.69 (r/w/o: 0.00/552.47/274.22) lat (ms,95%): 130.13 err/s: 0.00 reconn/s: 0.00
+[ 107s ] queue length: 8, concurrency: 8
+[ 108s ] thds: 8 tps: 115.31 qps: 692.88 (r/w/o: 0.00/462.25/230.63) lat (ms,95%): 434.83 err/s: 0.00 reconn/s: 0.00
+[ 108s ] queue length: 51, concurrency: 8
+[ 109s ] thds: 8 tps: 207.11 qps: 1240.62 (r/w/o: 0.00/827.42/413.21) lat (ms,95%): 369.77 err/s: 0.00 reconn/s: 0.00
+[ 109s ] queue length: 0, concurrency: 7
+[ 110s ] thds: 8 tps: 139.14 qps: 820.85 (r/w/o: 0.00/545.56/275.28) lat (ms,95%): 75.82 err/s: 0.00 reconn/s: 0.00
+[ 110s ] queue length: 0, concurrency: 4
+[ 111s ] thds: 8 tps: 172.47 qps: 1025.91 (r/w/o: 0.00/682.95/342.96) lat (ms,95%): 90.78 err/s: 0.00 reconn/s: 0.00
+[ 111s ] queue length: 0, concurrency: 5
+[ 112s ] thds: 8 tps: 142.77 qps: 881.94 (r/w/o: 0.00/590.32/291.62) lat (ms,95%): 158.63 err/s: 0.00 reconn/s: 0.00
+[ 112s ] queue length: 4, concurrency: 8
+[ 113s ] thds: 8 tps: 165.27 qps: 967.87 (r/w/o: 0.00/642.28/325.59) lat (ms,95%): 102.97 err/s: 0.00 reconn/s: 0.00
+[ 113s ] queue length: 0, concurrency: 7
+[ 114s ] thds: 8 tps: 128.79 qps: 800.08 (r/w/o: 0.00/537.61/262.46) lat (ms,95%): 104.84 err/s: 0.00 reconn/s: 0.00
+[ 114s ] queue length: 26, concurrency: 8
+[ 115s ] thds: 8 tps: 160.24 qps: 936.61 (r/w/o: 0.00/622.34/314.27) lat (ms,95%): 292.60 err/s: 0.00 reconn/s: 0.00
+[ 115s ] queue length: 0, concurrency: 2
+[ 116s ] thds: 8 tps: 150.10 qps: 900.62 (r/w/o: 0.00/600.42/300.21) lat (ms,95%): 66.84 err/s: 0.00 reconn/s: 0.00
+[ 116s ] queue length: 0, concurrency: 2
+[ 117s ] thds: 8 tps: 141.46 qps: 851.79 (r/w/o: 0.00/567.86/283.93) lat (ms,95%): 71.83 err/s: 0.00 reconn/s: 0.00
+[ 117s ] queue length: 0, concurrency: 3
+[ 118s ] thds: 8 tps: 131.24 qps: 798.45 (r/w/o: 0.00/532.97/265.48) lat (ms,95%): 81.48 err/s: 0.00 reconn/s: 0.00
+[ 118s ] queue length: 0, concurrency: 6
+[ 119s ] thds: 8 tps: 165.07 qps: 968.41 (r/w/o: 0.00/643.27/325.14) lat (ms,95%): 59.99 err/s: 0.00 reconn/s: 0.00
+[ 119s ] queue length: 0, concurrency: 3
+[ 120s ] thds: 8 tps: 161.30 qps: 973.76 (r/w/o: 0.00/648.18/325.58) lat (ms,95%): 54.83 err/s: 0.00 reconn/s: 0.00
+[ 120s ] queue length: 0, concurrency: 6
+[ 121s ] thds: 8 tps: 126.65 qps: 761.92 (r/w/o: 0.00/510.63/251.29) lat (ms,95%): 86.00 err/s: 0.00 reconn/s: 0.00
+[ 121s ] queue length: 0, concurrency: 2
+[ 122s ] thds: 8 tps: 142.94 qps: 881.66 (r/w/o: 0.00/589.77/291.89) lat (ms,95%): 77.19 err/s: 0.00 reconn/s: 0.00
+[ 122s ] queue length: 4, concurrency: 8
+[ 123s ] thds: 8 tps: 155.10 qps: 897.61 (r/w/o: 0.00/594.40/303.20) lat (ms,95%): 75.82 err/s: 0.00 reconn/s: 0.00
+[ 123s ] queue length: 0, concurrency: 1
+[ 124s ] thds: 8 tps: 161.76 qps: 969.59 (r/w/o: 0.00/647.06/322.53) lat (ms,95%): 53.85 err/s: 0.00 reconn/s: 0.00
+[ 124s ] queue length: 0, concurrency: 3
+[ 125s ] thds: 8 tps: 141.46 qps: 868.80 (r/w/o: 0.00/581.88/286.93) lat (ms,95%): 69.29 err/s: 0.00 reconn/s: 0.00
+[ 125s ] queue length: 0, concurrency: 4
+[ 126s ] thds: 8 tps: 135.69 qps: 799.18 (r/w/o: 0.00/530.79/268.39) lat (ms,95%): 56.84 err/s: 0.00 reconn/s: 0.00
+[ 126s ] queue length: 0, concurrency: 0
+[ 127s ] thds: 8 tps: 167.31 qps: 998.87 (r/w/o: 0.00/665.25/333.63) lat (ms,95%): 80.03 err/s: 0.00 reconn/s: 0.00
+[ 127s ] queue length: 0, concurrency: 0
+[ 128s ] thds: 8 tps: 155.84 qps: 945.00 (r/w/o: 0.00/631.33/313.67) lat (ms,95%): 54.83 err/s: 0.00 reconn/s: 0.00
+[ 128s ] queue length: 0, concurrency: 1
+[ 129s ] thds: 8 tps: 150.92 qps: 900.53 (r/w/o: 0.00/599.69/300.84) lat (ms,95%): 49.21 err/s: 0.00 reconn/s: 0.00
+[ 129s ] queue length: 0, concurrency: 3
+[ 130s ] thds: 8 tps: 153.14 qps: 918.86 (r/w/o: 0.00/612.57/306.29) lat (ms,95%): 23.10 err/s: 0.00 reconn/s: 0.00
+[ 130s ] queue length: 0, concurrency: 2
+[ 131s ] thds: 8 tps: 128.21 qps: 769.23 (r/w/o: 0.00/512.82/256.41) lat (ms,95%): 16.71 err/s: 0.00 reconn/s: 0.00
+[ 131s ] queue length: 0, concurrency: 1
+[ 132s ] thds: 8 tps: 168.77 qps: 1018.60 (r/w/o: 0.00/679.07/339.53) lat (ms,95%): 29.72 err/s: 0.00 reconn/s: 0.00
+[ 132s ] queue length: 0, concurrency: 3
+[ 133s ] thds: 8 tps: 158.14 qps: 937.81 (r/w/o: 0.00/624.54/313.27) lat (ms,95%): 37.56 err/s: 0.00 reconn/s: 0.00
+[ 133s ] queue length: 0, concurrency: 0
+[ 134s ] thds: 8 tps: 148.92 qps: 903.50 (r/w/o: 0.00/603.67/299.84) lat (ms,95%): 21.89 err/s: 0.00 reconn/s: 0.00
+[ 134s ] queue length: 1, concurrency: 2
+[ 135s ] thds: 8 tps: 154.01 qps: 918.07 (r/w/o: 0.00/611.05/307.02) lat (ms,95%): 17.01 err/s: 0.00 reconn/s: 0.00
+[ 135s ] queue length: 0, concurrency: 1
+[ 136s ] thds: 8 tps: 170.19 qps: 1029.09 (r/w/o: 0.00/686.73/342.37) lat (ms,95%): 17.95 err/s: 0.00 reconn/s: 0.00
+[ 136s ] queue length: 0, concurrency: 4
+[ 137s ] thds: 8 tps: 161.20 qps: 955.26 (r/w/o: 0.00/635.84/319.41) lat (ms,95%): 22.69 err/s: 0.00 reconn/s: 0.00
+[ 137s ] queue length: 0, concurrency: 2
+[ 138s ] thds: 8 tps: 145.40 qps: 872.38 (r/w/o: 0.00/581.59/290.79) lat (ms,95%): 26.68 err/s: 0.00 reconn/s: 0.00
+[ 138s ] queue length: 0, concurrency: 4
+[ 139s ] thds: 8 tps: 160.07 qps: 969.51 (r/w/o: 0.00/647.35/322.16) lat (ms,95%): 27.66 err/s: 0.00 reconn/s: 0.00
+[ 139s ] queue length: 0, concurrency: 1
+[ 140s ] thds: 8 tps: 146.00 qps: 871.99 (r/w/o: 0.00/580.99/291.00) lat (ms,95%): 19.29 err/s: 0.00 reconn/s: 0.00
+[ 140s ] queue length: 0, concurrency: 2
+[ 141s ] thds: 8 tps: 153.06 qps: 914.35 (r/w/o: 0.00/608.23/306.12) lat (ms,95%): 15.83 err/s: 0.00 reconn/s: 0.00
+[ 141s ] queue length: 0, concurrency: 1
+[ 142s ] thds: 8 tps: 132.95 qps: 801.73 (r/w/o: 0.00/535.82/265.91) lat (ms,95%): 30.26 err/s: 0.00 reconn/s: 0.00
+[ 142s ] queue length: 0, concurrency: 1
+[ 143s ] thds: 8 tps: 138.00 qps: 824.00 (r/w/o: 0.00/548.00/276.00) lat (ms,95%): 16.12 err/s: 0.00 reconn/s: 0.00
+[ 143s ] queue length: 0, concurrency: 1
+[ 144s ] thds: 8 tps: 148.90 qps: 911.36 (r/w/o: 0.00/609.57/301.79) lat (ms,95%): 20.00 err/s: 0.00 reconn/s: 0.00
+[ 144s ] queue length: 0, concurrency: 4
+[ 145s ] thds: 8 tps: 132.32 qps: 775.17 (r/w/o: 0.00/515.46/259.71) lat (ms,95%): 16.41 err/s: 0.00 reconn/s: 0.00
+[ 145s ] queue length: 0, concurrency: 4
+[ 146s ] thds: 8 tps: 169.34 qps: 1017.06 (r/w/o: 0.00/677.37/339.70) lat (ms,95%): 18.61 err/s: 0.00 reconn/s: 0.00
+[ 146s ] queue length: 0, concurrency: 1
+[ 147s ] thds: 8 tps: 151.77 qps: 922.61 (r/w/o: 0.00/617.07/305.54) lat (ms,95%): 15.83 err/s: 0.00 reconn/s: 0.00
+[ 147s ] queue length: 0, concurrency: 1
+[ 148s ] thds: 8 tps: 140.03 qps: 828.20 (r/w/o: 0.00/550.14/278.07) lat (ms,95%): 23.52 err/s: 0.00 reconn/s: 0.00
+[ 148s ] queue length: 0, concurrency: 0
+[ 149s ] thds: 8 tps: 143.94 qps: 872.57 (r/w/o: 0.00/583.70/288.87) lat (ms,95%): 38.94 err/s: 0.00 reconn/s: 0.00
+[ 149s ] queue length: 0, concurrency: 1
+[ 150s ] thds: 8 tps: 164.81 qps: 1002.91 (r/w/o: 0.00/670.28/332.63) lat (ms,95%): 26.20 err/s: 0.00 reconn/s: 0.00
+[ 150s ] queue length: 0, concurrency: 1
+[ 151s ] thds: 8 tps: 147.40 qps: 860.32 (r/w/o: 0.00/570.54/289.78) lat (ms,95%): 27.17 err/s: 0.00 reconn/s: 0.00
+[ 151s ] queue length: 0, concurrency: 1
+[ 152s ] thds: 8 tps: 132.36 qps: 830.96 (r/w/o: 0.00/558.28/272.67) lat (ms,95%): 21.11 err/s: 0.00 reconn/s: 0.00
+[ 152s ] queue length: 0, concurrency: 4
+[ 153s ] thds: 8 tps: 168.24 qps: 992.42 (r/w/o: 0.00/658.94/333.48) lat (ms,95%): 38.94 err/s: 0.00 reconn/s: 0.00
+[ 153s ] queue length: 0, concurrency: 6
+[ 154s ] thds: 8 tps: 146.65 qps: 859.80 (r/w/o: 0.00/571.53/288.28) lat (ms,95%): 21.11 err/s: 0.00 reconn/s: 0.00
+[ 154s ] queue length: 0, concurrency: 0
+[ 155s ] thds: 8 tps: 153.09 qps: 933.52 (r/w/o: 0.00/624.35/309.17) lat (ms,95%): 25.28 err/s: 0.00 reconn/s: 0.00
+[ 155s ] queue length: 0, concurrency: 3
+[ 156s ] thds: 8 tps: 147.54 qps: 875.29 (r/w/o: 0.00/582.20/293.09) lat (ms,95%): 24.83 err/s: 0.00 reconn/s: 0.00
+[ 156s ] queue length: 0, concurrency: 0
+[ 157s ] thds: 8 tps: 154.16 qps: 919.98 (r/w/o: 0.00/612.65/307.33) lat (ms,95%): 23.52 err/s: 0.00 reconn/s: 0.00
+[ 157s ] queue length: 0, concurrency: 0
+[ 158s ] thds: 8 tps: 158.28 qps: 949.67 (r/w/o: 0.00/633.11/316.56) lat (ms,95%): 28.67 err/s: 0.00 reconn/s: 0.00
+[ 158s ] queue length: 0, concurrency: 0
+[ 159s ] thds: 8 tps: 172.15 qps: 1032.91 (r/w/o: 0.00/688.61/344.30) lat (ms,95%): 25.28 err/s: 0.00 reconn/s: 0.00
+[ 159s ] queue length: 0, concurrency: 2
+[ 160s ] thds: 8 tps: 149.79 qps: 910.74 (r/w/o: 0.00/606.16/304.58) lat (ms,95%): 21.50 err/s: 0.00 reconn/s: 0.00
+[ 160s ] queue length: 0, concurrency: 5
+[ 161s ] thds: 8 tps: 186.01 qps: 1114.03 (r/w/o: 0.00/745.05/368.98) lat (ms,95%): 20.00 err/s: 0.00 reconn/s: 0.00
+[ 161s ] queue length: 0, concurrency: 2
+[ 162s ] thds: 8 tps: 165.97 qps: 985.82 (r/w/o: 0.00/655.88/329.94) lat (ms,95%): 21.50 err/s: 0.00 reconn/s: 0.00
+[ 162s ] queue length: 1, concurrency: 2
+[ 163s ] thds: 8 tps: 135.75 qps: 842.45 (r/w/o: 0.00/562.96/279.49) lat (ms,95%): 25.74 err/s: 0.00 reconn/s: 0.00
+[ 163s ] queue length: 3, concurrency: 8
+[ 164s ] thds: 8 tps: 132.63 qps: 782.81 (r/w/o: 0.00/520.54/262.27) lat (ms,95%): 22.28 err/s: 0.00 reconn/s: 0.00
+[ 164s ] queue length: 0, concurrency: 8
+[ 165s ] thds: 8 tps: 158.69 qps: 942.11 (r/w/o: 0.00/627.74/314.37) lat (ms,95%): 24.38 err/s: 0.00 reconn/s: 0.00
+[ 165s ] queue length: 0, concurrency: 2
+[ 166s ] thds: 8 tps: 130.08 qps: 785.48 (r/w/o: 0.00/525.32/260.16) lat (ms,95%): 70.55 err/s: 0.00 reconn/s: 0.00
+[ 166s ] queue length: 0, concurrency: 2
+[ 167s ] thds: 8 tps: 151.98 qps: 901.87 (r/w/o: 0.00/599.92/301.96) lat (ms,95%): 19.29 err/s: 0.00 reconn/s: 0.00
+[ 167s ] queue length: 0, concurrency: 1
+[ 168s ] thds: 8 tps: 140.86 qps: 854.15 (r/w/o: 0.00/569.43/284.72) lat (ms,95%): 38.94 err/s: 0.00 reconn/s: 0.00
+[ 168s ] queue length: 0, concurrency: 2
+[ 169s ] thds: 8 tps: 147.98 qps: 891.87 (r/w/o: 0.00/595.91/295.96) lat (ms,95%): 29.72 err/s: 0.00 reconn/s: 0.00
+[ 169s ] queue length: 0, concurrency: 3
+[ 170s ] thds: 8 tps: 151.39 qps: 895.29 (r/w/o: 0.00/595.52/299.77) lat (ms,95%): 18.61 err/s: 0.00 reconn/s: 0.00
+[ 170s ] queue length: 0, concurrency: 0
+[ 171s ] thds: 8 tps: 133.89 qps: 817.30 (r/w/o: 0.00/545.54/271.77) lat (ms,95%): 23.10 err/s: 0.00 reconn/s: 0.00
+[ 171s ] queue length: 0, concurrency: 5
+[ 172s ] thds: 8 tps: 169.14 qps: 1020.84 (r/w/o: 0.00/682.56/338.28) lat (ms,95%): 20.74 err/s: 0.00 reconn/s: 0.00
+[ 172s ] queue length: 0, concurrency: 4
+[ 173s ] thds: 8 tps: 148.86 qps: 878.17 (r/w/o: 0.00/583.45/294.72) lat (ms,95%): 29.72 err/s: 0.00 reconn/s: 0.00
+[ 173s ] queue length: 0, concurrency: 2
+[ 174s ] thds: 8 tps: 148.86 qps: 893.15 (r/w/o: 0.00/593.45/299.70) lat (ms,95%): 28.67 err/s: 0.00 reconn/s: 0.00
+[ 174s ] queue length: 0, concurrency: 5
+[ 175s ] thds: 8 tps: 170.51 qps: 1018.00 (r/w/o: 0.00/680.01/337.99) lat (ms,95%): 26.20 err/s: 0.00 reconn/s: 0.00
+[ 175s ] queue length: 0, concurrency: 0
+[ 176s ] thds: 8 tps: 156.04 qps: 936.24 (r/w/o: 0.00/624.16/312.08) lat (ms,95%): 18.28 err/s: 0.00 reconn/s: 0.00
+[ 176s ] queue length: 0, concurrency: 0
+[ 177s ] thds: 8 tps: 143.67 qps: 870.01 (r/w/o: 0.00/579.67/290.34) lat (ms,95%): 16.12 err/s: 0.00 reconn/s: 0.00
+[ 177s ] queue length: 0, concurrency: 4
+[ 178s ] thds: 8 tps: 153.95 qps: 915.70 (r/w/o: 0.00/610.80/304.90) lat (ms,95%): 19.65 err/s: 0.00 reconn/s: 0.00
+[ 178s ] queue length: 0, concurrency: 0
+[ 179s ] thds: 8 tps: 159.25 qps: 955.51 (r/w/o: 0.00/637.00/318.50) lat (ms,95%): 29.19 err/s: 0.00 reconn/s: 0.00
+[ 179s ] queue length: 0, concurrency: 0
+[ 180s ] thds: 8 tps: 147.07 qps: 882.40 (r/w/o: 0.00/588.26/294.13) lat (ms,95%): 17.95 err/s: 0.00 reconn/s: 0.00
+[ 180s ] queue length: 0, concurrency: 0
+[ 181s ] thds: 8 tps: 156.00 qps: 936.02 (r/w/o: 0.00/624.01/312.01) lat (ms,95%): 38.94 err/s: 0.00 reconn/s: 0.00
+[ 181s ] queue length: 0, concurrency: 0
+[ 182s ] thds: 8 tps: 169.93 qps: 1019.58 (r/w/o: 0.00/679.72/339.86) lat (ms,95%): 20.37 err/s: 0.00 reconn/s: 0.00
+[ 182s ] queue length: 0, concurrency: 0
+[ 183s ] thds: 8 tps: 159.47 qps: 956.81 (r/w/o: 0.00/637.87/318.94) lat (ms,95%): 39.65 err/s: 0.00 reconn/s: 0.00
+[ 183s ] queue length: 0, concurrency: 0
+[ 184s ] thds: 8 tps: 157.60 qps: 947.61 (r/w/o: 0.00/631.41/316.20) lat (ms,95%): 21.11 err/s: 0.00 reconn/s: 0.00
+[ 184s ] queue length: 1, concurrency: 1
+[ 185s ] thds: 8 tps: 170.78 qps: 1022.71 (r/w/o: 0.00/682.14/340.57) lat (ms,95%): 18.61 err/s: 0.00 reconn/s: 0.00
+[ 185s ] queue length: 0, concurrency: 0
+[ 186s ] thds: 8 tps: 130.79 qps: 789.74 (r/w/o: 0.00/526.16/263.58) lat (ms,95%): 34.33 err/s: 0.00 reconn/s: 0.00
+[ 186s ] queue length: 0, concurrency: 3
+[ 187s ] thds: 8 tps: 150.38 qps: 902.27 (r/w/o: 0.00/602.51/299.75) lat (ms,95%): 23.10 err/s: 0.00 reconn/s: 0.00
+[ 187s ] queue length: 0, concurrency: 1
+[ 188s ] thds: 8 tps: 139.99 qps: 844.95 (r/w/o: 0.00/563.97/280.98) lat (ms,95%): 19.65 err/s: 0.00 reconn/s: 0.00
+[ 188s ] queue length: 0, concurrency: 1
+[ 189s ] thds: 8 tps: 144.05 qps: 865.29 (r/w/o: 0.00/576.19/289.10) lat (ms,95%): 22.69 err/s: 0.00 reconn/s: 0.00
+[ 189s ] queue length: 0, concurrency: 3
