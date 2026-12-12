@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{PostgreSQL: RTO (s) and RPO (s, transactions) per strategy and loss scenario: repetitions n, mean, variance and P95 (SD and 95\% CI in the CSV).}
+\label{tab:rq1_pg}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllllllllll}
+\hline
+dbms & size & scenario & strategy & rto\_s\_n & rto\_s\_mean & rto\_s\_var & rto\_s\_p95 & rpo\_s\_mean & rpo\_s\_var & rpo\_s\_p95 & rpo\_tx\_mean \\
+\hline
+pg & large & corrupt\_files & logical & 5.00 & 266.79 & 17375.39 & 389.17 & 450.88 & 65977.51 & 799.07 & 7211.00 \\
+pg & large & corrupt\_files & physical & 5.00 & 94.01 & 3086.19 & 162.13 & 63.65 & 7.17 & 66.98 & 1290.40 \\
+pg & large & corrupt\_files & pitr & 5.00 & 183.64 & 6960.25 & 293.10 & 0.00 & 0.00 & 0.00 & 0.00 \\
+pg & large & drop\_table & logical & 5.00 & 228.50 & 17034.53 & 405.89 & 428.57 & 73059.80 & 801.88 & 6521.60 \\
+pg & large & drop\_table & physical & 5.00 & 140.04 & 8309.95 & 253.19 & 68.08 & 67.75 & 78.26 & 1182.20 \\
+pg & large & drop\_table & pitr & 5.00 & 213.60 & 19435.09 & 402.58 & 0.03 & 0.00 & 0.06 & 0.60 \\
+pg & large & instance\_loss & logical & 5.00 & 179.88 & 10999.63 & 322.10 & 334.21 & 28834.30 & 564.40 & 6044.60 \\
+pg & large & instance\_loss & physical & 5.00 & 130.80 & 5255.12 & 186.05 & 64.99 & 12.61 & 68.88 & 1221.60 \\
+pg & large & instance\_loss & pitr & 5.00 & 100.57 & 2601.37 & 169.96 & 5.92 & 14.91 & 10.72 & 122.60 \\
+pg & small & corrupt\_files & logical & 5.00 & 102.82 & 1758.11 & 149.56 & 181.85 & 1095.07 & 226.47 & 3637.00 \\
+pg & small & corrupt\_files & physical & 5.00 & 70.97 & 1251.66 & 113.20 & 64.55 & 12.48 & 69.15 & 1384.80 \\
+pg & small & corrupt\_files & pitr & 5.00 & 157.55 & 9276.30 & 267.85 & 0.00 & 0.00 & 0.00 & 0.00 \\
+pg & small & drop\_table & logical & 5.00 & 168.62 & 6605.06 & 250.45 & 310.97 & 30483.63 & 508.00 & 4499.60 \\
+pg & small & drop\_table & physical & 5.00 & 62.87 & 1060.44 & 107.72 & 63.31 & 3.95 & 65.73 & 1374.40 \\
+pg & small & drop\_table & pitr & 5.00 & 134.92 & 4408.00 & 226.12 & 0.02 & 0.00 & 0.06 & 0.40 \\
+pg & small & instance\_loss & logical & 5.00 & 126.58 & 6938.67 & 225.70 & 283.30 & 60941.56 & 624.38 & 4084.60 \\
+pg & small & instance\_loss & physical & 5.00 & 82.23 & 1341.27 & 116.49 & 64.95 & 13.17 & 69.25 & 1142.00 \\
+pg & small & instance\_loss & pitr & 5.00 & 69.26 & 3806.50 & 152.27 & 7.64 & 13.47 & 10.21 & 152.20 \\
+\hline
+\end{tabular}}
+\end{table*}

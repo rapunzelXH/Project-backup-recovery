@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{PostgreSQL: Impact of running a backup on the live workload (paired Wilcoxon, baseline vs. backup window).}
+\label{tab:rq3_pg}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllllllllll}
+\hline
+dbms & size & strategy & n & base\_p95\_ms & backup\_p95\_ms & base\_tps & backup\_tps & backup\_s & backup\_gb & wilcoxon\_p \\
+\hline
+pg & large & logical & 15 & 3602.25 & 30237.29 & 135.56 & 121.30 & 340.56 & 1.36 & 0.00 \\
+pg & large & physical & 15 & 5469.96 & 33374.76 & 127.38 & 117.71 & 223.25 & 2.81 & 0.00 \\
+pg & large & pitr & 15 & 1641.96 & 13808.13 & 139.41 & 137.98 & 156.17 & 2.81 & 0.00 \\
+pg & small & logical & 15 & 3986.93 & 18776.95 & 131.09 & 130.89 & 196.75 & 0.78 & 0.00 \\
+pg & small & physical & 15 & 3325.36 & 19266.49 & 139.72 & 127.30 & 130.59 & 1.61 & 0.00 \\
+pg & small & pitr & 15 & 1667.36 & 10567.19 & 145.09 & 138.60 & 100.41 & 1.61 & 0.00 \\
+\hline
+\end{tabular}}
+\end{table*}

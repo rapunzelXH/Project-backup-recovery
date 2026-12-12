@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{PostgreSQL: Scaling of median RTO with database size (exponent 1 = linear).}
+\label{tab:rq2a_pg}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lllllll}
+\hline
+dbms & scenario & strategy & rto\_med\_small & rto\_med\_large & rto\_ratio & scaling\_exponent \\
+\hline
+pg & corrupt\_files & logical & 86.11 & 303.85 & 3.53 & 2.26 \\
+pg & corrupt\_files & physical & 56.97 & 56.78 & 1.00 & -0.01 \\
+pg & corrupt\_files & pitr & 89.50 & 131.47 & 1.47 & 0.69 \\
+pg & drop\_table & logical & 175.24 & 151.03 & 0.86 & -0.27 \\
+pg & drop\_table & physical & 46.22 & 84.46 & 1.83 & 1.08 \\
+pg & drop\_table & pitr & 108.66 & 158.49 & 1.46 & 0.68 \\
+pg & instance\_loss & logical & 73.78 & 138.11 & 1.87 & 1.13 \\
+pg & instance\_loss & physical & 95.32 & 180.93 & 1.90 & 1.15 \\
+pg & instance\_loss & pitr & 42.26 & 86.09 & 2.04 & 1.28 \\
+\hline
+\end{tabular}}
+\end{table}
