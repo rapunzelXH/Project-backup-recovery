@@ -1,0 +1,10 @@
+\section{Ethics Statement and Conclusion}
+
+All experiments were conducted in isolated containers using synthetic data. Failures were induced by the project's own experiment harness. No real personal data, credentials, or third-party systems were involved. The experiments were designed to measure recovery behaviour and did not involve testing external systems.
+
+This study compared logical, physical, and point-in-time recovery on PostgreSQL 16.4 and MariaDB 11.4.3. Across both systems, PITR achieved the lowest observed RPO: PostgreSQL median RPO ranged from 0 to 9.843 seconds, while MariaDB PITR recorded zero-second median RPO in all three tested failure scenarios. PostgreSQL physical recovery had the fastest RTO in four of six size--scenario combinations; MariaDB results showed a less consistent ranking, with physical recovery fastest for corrupted files and PITR fastest for table drop and instance loss. Backup operations increased P95 latency in both systems, although the magnitude varied by strategy.
+
+The PostgreSQL main matrix and write-load experiments were completed with 108 successful runs and no harness errors. The MariaDB main matrix was incomplete: 24 valid runs were available, with two unique failed run identifiers and 19 planned runs not started. MariaDB results therefore provide useful observations but do not support complete size-scaling or write-load conclusions. Overall, the findings demonstrate that PITR can substantially reduce observed data loss, but recovery objectives must be validated through repeated restore tests under the intended workload and infrastructure.
+
+\section*{Acknowledgements}
+The authors used AI-assisted tools to support code troubleshooting, experiment documentation, and language editing. All experimental results, interpretations, and final manuscript decisions were reviewed by the authors, who take responsibility for the work.

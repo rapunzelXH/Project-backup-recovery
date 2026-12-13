@@ -4,12 +4,19 @@
 \caption{MariaDB: RTO (s) and RPO (s, transactions): repetitions n, mean, variance and P95 (SD and 95\% CI in the CSV).}
 \label{tab:rq1_mariadb}
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{llllllllll}
+\begin{tabular}{llllllllllll}
 \hline
-dbms & size & scenario & strategy & rto\_s\_n & rto\_s\_mean & rto\_s\_p95 & rpo\_s\_mean & rpo\_s\_p95 & rpo\_tx\_mean \\
+dbms & size & scenario & strategy & rto\_s\_n & rto\_s\_mean & rto\_s\_var & rto\_s\_p95 & rpo\_s\_mean & rpo\_s\_var & rpo\_s\_p95 & rpo\_tx\_mean \\
 \hline
-mariadb & large & drop\_table & physical & 1.00 & 8001.97 & 8001.97 & 36.03 & 36.03 & 108.00 \\
-mariadb & large & instance\_loss & logical & 1.00 & 1363.57 & 1363.57 & 8348.35 & 8348.35 & 10238.00 \\
+mariadb & large & corrupt\_files & logical & 3.00 & 1591.19 & 79054.12 & 1868.08 & 3233.01 & 68644.01 & 3468.85 & 10468.67 \\
+mariadb & large & corrupt\_files & physical & 2.00 & 959.51 & 8759.88 & 1019.08 & 38.39 & 1.77 & 39.24 & 116.00 \\
+mariadb & large & corrupt\_files & pitr & 3.00 & 1080.21 & 52124.57 & 1302.61 & 0.00 & 0.00 & 0.00 & 0.00 \\
+mariadb & large & drop\_table & logical & 2.00 & 1918.35 & 3620.34 & 1956.64 & 2861.68 & 34828.73 & 2980.44 & 10068.50 \\
+mariadb & large & drop\_table & physical & 2.00 & 4561.17 & 23678141.95 & 7657.89 & 35.51 & 0.54 & 35.98 & 110.00 \\
+mariadb & large & drop\_table & pitr & 3.00 & 1145.87 & 4678.37 & 1209.74 & 0.00 & 0.00 & 0.00 & 0.00 \\
+mariadb & large & instance\_loss & logical & 3.00 & 1598.91 & 44910.14 & 1763.03 & 4558.13 & 10777156.85 & 7785.10 & 9843.33 \\
+mariadb & large & instance\_loss & physical & 3.00 & 1041.76 & 24257.61 & 1153.20 & 36.35 & 7.67 & 38.89 & 117.67 \\
+mariadb & large & instance\_loss & pitr & 3.00 & 1111.99 & 85330.34 & 1400.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
 \hline
 \end{tabular}}
 \end{table*}

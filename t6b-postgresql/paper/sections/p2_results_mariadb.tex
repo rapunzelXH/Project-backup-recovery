@@ -1,0 +1,40 @@
+% Results based on the 24 valid MariaDB main runs and the available backup-impact observations.
+\subsection{MariaDB 11.4.3 (mariadb-dump, mariadb-backup, binlog streaming)}
+
+\textbf{RQ1: RPO and RTO.}
+\maybeinput{../../t6b-mariadb/results_hdd/analysis_mariadb/tables/rq1_rpo_rto.tex}
+
+\begin{figure}[t]
+\centering
+\maybefig{\columnwidth}{../../t6b-mariadb/results_hdd/analysis_mariadb/figures/fig_rto_boxplot.pdf}
+\caption{MariaDB 11.4.3: RTO by recovery strategy and failure scenario. The number of valid repetitions varies between two and three per cell.}
+\label{fig:rto_mariadb}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\maybefig{\columnwidth}{../../t6b-mariadb/results_hdd/analysis_mariadb/figures/fig_rpo_bar.pdf}
+\caption{MariaDB 11.4.3: RPO in seconds of acknowledged writes lost.}
+\label{fig:rpo_mariadb}
+\end{figure}
+
+The available MariaDB main experiments cover only the large database configuration. Each strategy--scenario cell contains two or three valid repetitions. PITR achieved a median RPO of zero seconds in all three failure scenarios. The median RPO for physical recovery was 38.391 seconds for corrupted files, 35.510 seconds for table drop, and 36.211 seconds for instance loss. Logical recovery had substantially higher median RPO values: 3232.878, 2861.678, and 2715.828 seconds, respectively.
+
+The omnibus Kruskal--Wallis tests indicated differences in RPO for corrupted files ($p=0.0376$) and instance loss ($p=0.0241$), but not for table drop ($p=0.0559$). However, no pairwise comparison remained statistically significant after Holm correction. RTO results were also not statistically significant across strategies in any scenario. Descriptively, physical recovery had the lowest median RTO for corrupted files (959.51 s), whereas PITR was fastest for table drop (1138.52 s) and instance loss (963.24 s). These findings provide descriptive support for lower PITR RPO, but do not establish statistically significant pairwise differences. All nine strategy--scenario cells had a 100\% restore success rate among completed runs, with two or three valid repetitions per cell. Corruption detection succeeded in all eight tested cases.
+
+\textbf{RQ2: Scaling with size and write load.}
+The MariaDB experiment did not produce a complete small-database condition or any write-load runs. One small pilot execution was recorded, but it is not treated as a valid experimental condition. Consequently, size-scaling exponents and write-load effects cannot be estimated for MariaDB, and no conclusions are drawn for H4 or H5 from this DBMS.
+
+\textbf{RQ3: Cost of backup on the running database.}
+\maybeinput{../../t6b-mariadb/results_hdd/analysis_mariadb/tables/rq3_backup_impact.tex}
+
+\begin{figure}[t]
+\centering
+\maybefig{0.85\columnwidth}{../../t6b-mariadb/results_hdd/analysis_mariadb/figures/fig_rq3_latency.pdf}
+\caption{MariaDB 11.4.3: P95 latency during backup compared with the baseline.}
+\label{fig:rq3_mariadb}
+\end{figure}
+
+Backup activity increased P95 latency for all three strategies. Median P95 latency increases were 571.13\% for logical backup, 204.26\% for physical backup, and 282.20\% for PITR. Paired Wilcoxon tests indicated statistically significant increases for logical ($p=0.0078$), physical ($p=0.0156$), and PITR ($p=0.0039$) backup observations. Logical backup showed the largest median latency increase, although the variability and limited sample sizes warrant caution.
+
+Median backup durations were 2947.16 s for logical, 723.21 s for physical, and 775.92 s for PITR. The corresponding median backup sizes were approximately 3.94 GB, 9.72 GB, and 9.71 GB. Throughput changes were variable, particularly for logical and PITR backups. Thus, the MariaDB observations support the conclusion that backup activity can impose a substantial latency cost, while the magnitude depends on the strategy.

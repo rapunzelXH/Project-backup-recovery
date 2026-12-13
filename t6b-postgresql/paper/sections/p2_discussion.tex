@@ -1,0 +1,15 @@
+\section{Discussion}
+
+\textbf{PostgreSQL vs. MariaDB.}
+Across both DBMSs, PITR achieved the lowest observed RPO. In PostgreSQL, PITR median RPO ranged from 0 to 9.843 seconds across the tested sizes and scenarios, while in MariaDB it was zero in all three scenarios with available valid results. Logical recovery had the highest RPO in both systems. Physical recovery generally provided an intermediate RPO. RTO rankings were less consistent: PostgreSQL physical recovery was fastest in four of six size--scenario combinations, whereas MariaDB physical recovery was fastest for corrupted files and PITR for table drop and instance loss. These comparisons are descriptive because the MariaDB main matrix was incomplete and included only the large database configuration, with two or three repetitions per cell.
+
+The PITR results also reflect differences in log-management mechanisms. PostgreSQL used WAL archiving with a configured 30-second archive timeout, while MariaDB used binary-log streaming. The observed zero-second MariaDB PITR RPO should be interpreted as a result of the tested runs, not as a guarantee of zero data loss under all failure conditions. Similarly, the PostgreSQL results show that archive configuration and workload influence the amount of acknowledged data that may be unavailable after instance loss.
+
+\textbf{Implications for DBAs and developers.}
+The results show that backup selection should be based on explicit recovery objectives rather than backup completion alone. Logical backups provide portability and selective data handling, but their observed RPO was substantially higher and their restore times can be long. Physical backups can provide faster restoration, while PITR offers fine-grained recovery when transaction logs are retained and available. Operators should monitor backup completion, log archiving or streaming, storage health, and restore readiness. Regular restore drills are necessary to verify that backup artifacts are usable and that measured RPO and RTO satisfy organisational requirements.
+
+\textbf{Standards.}
+Our measurements provide empirical context for the recovery objectives addressed by NIST SP 800-53 controls CP-9 (System Backup) and CP-10 (System Recovery and Reconstitution)~\cite{nist80053}. Corruption detection is relevant to data-integrity weaknesses such as CWE-354~\cite{cwe}. Regular recovery testing and secure operational practices are also consistent with the NIST Secure Software Development Framework~\cite{ssdf}, CIS Benchmarks~\cite{cis}, and the OWASP Database Security Cheat Sheet~\cite{owaspdb}.
+
+\textbf{Joint view with T6-A and T6-C.}
+This study measures recovery performance and backup overhead; it does not independently evaluate the security configuration comparisons or verification mechanisms studied by the other Topic 6 groups. A combined interpretation should therefore be made only alongside their validated findings. In particular, the recovery-time cost of security controls and the ability of independent verification to detect induced corruption require evidence from the corresponding T6-A and T6-C results.

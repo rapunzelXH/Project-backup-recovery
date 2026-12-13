@@ -1,0 +1,52 @@
+run_id,error
+mariadb-main-large-medium-logical-drop_table-r3,"CmdError: command failed rc=1: docker run --rm -v /mnt/t6b/t6b-run/volumes:/v debian:12.7-slim bash -c 'set -euo pipefail; mkdir -p /v/ma_data && find /v/ma_data -mindepth 1 -delete && cp -a --reflink=auto /v/golden_ma_large/. /v/ma_data/'
+STDOUT:
+STDERR:t16.ibd': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest3.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest14.ibd': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest15.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/rpo_ledger.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench': No such file or directory
+find: cannot delete '/v/ma_data/undo001': No such file or directory
+find: cannot delete '/v/ma_data/mysql-bin.000001': No such file or directory
+find: cannot delete '/v/ma_data/ib_buffer_pool': No such file or directory
+find: cannot delete '/v/ma_data/undo003': No such file or directory
+find: cannot delete '/v/ma_data/ddl_recovery.log': No such file or directory
+find: cannot delete '/v/ma_data/ibtmp1': No such file or directory
+find: cannot delete '/v/ma_data/mariadb_upgrade_info': No such file or directory
+find: cannot delete '/v/ma_data/.my-healthcheck.cnf': No such file or directory
+find: cannot delete '/v/ma_data/mysql-bin.000002': No such file or directory
+find: cannot delete '/v/ma_data/aria_log_control': No such file or directory
+find: cannot delete '/v/ma_data/undo002': No such file or directory
+find: cannot delete '/v/ma_data/ib_logfile0': No such file or directory
+find: cannot delete '/v/ma_data/mysql-bin.index': No such file or directory
+find: cannot delete '/v/ma_data/mysql-bin.000001.idx': No such file or directory
+find: '/v/ma_data/mysql': No such file or directory
+find: cannot delete '/v/ma_data/mysql': No such file or directory
+find: cannot delete '/v/ma_data/ibdata1': No such file or directory
+find: cannot delete '/v/ma_data/aria_log.00000001': No such file or directory
+find: cannot delet"
+mariadb-main-large-medium-physical-corrupt_files-r3,"CmdError: command failed rc=1: docker run --rm -v /mnt/t6b/t6b-run/volumes:/v debian:12.7-slim bash -c 'set -euo pipefail; mkdir -p /v/ma_data && find /v/ma_data -mindepth 1 -delete && cp -a --reflink=auto /v/golden_ma_large/. /v/ma_data/'
+STDOUT:
+STDERR:find: cannot delete '/v/ma_data/bench/sbtest8.ibd': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest13.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest13.ibd': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest8.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest14.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest4.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest1.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest1.ibd': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest6.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest5.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest16.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest15.ibd': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest11.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest10.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest6.ibd': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest11.ibd': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest7.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest12.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest9.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest2.frm': No such file or directory
+find: cannot delete '/v/ma_data/bench/sbtest7.ibd': No such file or directory
+"

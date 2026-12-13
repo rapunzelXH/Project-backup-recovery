@@ -1,0 +1,7 @@
+\begin{abstract}
+Database backups are essential for protecting against data loss and corruption, but their effectiveness depends on measurable recovery objectives. This study evaluates the Recovery Point Objective (RPO), Recovery Time Objective (RTO), and runtime overhead of logical, physical, and point-in-time recovery (PITR) on PostgreSQL 16.4 and MariaDB 11.4.3. We induced table-drop, data-corruption, and instance-loss scenarios under a continuous write workload and measured acknowledged transactions using a client-side commit ledger. The completed PostgreSQL experiments comprised 90 main runs and 18 additional write-load runs. MariaDB produced 24 valid main runs, but its planned matrix was incomplete. Across both systems, PITR achieved the lowest observed RPO: PostgreSQL median RPO ranged from 0 to 9.843 seconds, while MariaDB PITR recorded zero-second median RPO in all tested scenarios. RTO rankings varied by database and failure scenario. Backup operations increased P95 latency, with the magnitude depending on the strategy. The incomplete MariaDB matrix limits conclusions about database-size scaling and write-load effects. The replication package provides the experiment harness, configurations, analysis scripts, and collected results.
+\end{abstract}
+
+\begin{IEEEkeywords}
+database backup, disaster recovery, RPO, RTO, point-in-time recovery, PostgreSQL, MariaDB
+\end{IEEEkeywords}

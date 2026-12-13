@@ -1,3 +1,10 @@
 dbms,size,scenario,strategy,success,n,rate,ci_lo,ci_hi
-mariadb,large,drop_table,physical,1,1,1.0,0.20654329147389294,1.0
-mariadb,large,instance_loss,logical,1,1,1.0,0.20654329147389294,1.0
+mariadb,large,corrupt_files,logical,3,3,1.0,0.43849391955098227,1.0
+mariadb,large,corrupt_files,physical,2,2,1.0,0.34237195288961925,1.0
+mariadb,large,corrupt_files,pitr,3,3,1.0,0.43849391955098227,1.0
+mariadb,large,drop_table,logical,2,2,1.0,0.34237195288961925,1.0
+mariadb,large,drop_table,physical,2,2,1.0,0.34237195288961925,1.0
+mariadb,large,drop_table,pitr,3,3,1.0,0.43849391955098227,1.0
+mariadb,large,instance_loss,logical,3,3,1.0,0.43849391955098227,1.0
+mariadb,large,instance_loss,physical,3,3,1.0,0.43849391955098227,1.0
+mariadb,large,instance_loss,pitr,3,3,1.0,0.43849391955098227,1.0

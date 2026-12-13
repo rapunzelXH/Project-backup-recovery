@@ -8,8 +8,9 @@
 \hline
 dbms & size & strategy & n & base\_p95\_ms & backup\_p95\_ms & base\_tps & backup\_tps & backup\_s & backup\_gb & wilcoxon\_p \\
 \hline
-mariadb & large & logical & 1 & 15162.72 & 91673.40 & 4.00 & 4.85 & 8305.52 & 3.94 & -- \\
-mariadb & large & physical & 1 & 14682.90 & 44673.89 & 7.99 & 0.96 & 683.66 & 9.72 & -- \\
+mariadb & large & logical & 8 & 11054.58 & 89695.64 & 5.71 & 4.52 & 3600.17 & 3.94 & 0.01 \\
+mariadb & large & physical & 7 & 12649.96 & 41234.94 & 7.10 & 0.92 & 2526.27 & 9.71 & 0.02 \\
+mariadb & large & pitr & 9 & 10908.36 & 38764.43 & 4.82 & 0.81 & 2679.57 & 9.70 & 0.00 \\
 \hline
 \end{tabular}}
 \end{table*}
